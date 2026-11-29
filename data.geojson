@@ -5356,11 +5356,14 @@
       },
       "properties": {
         "addr:city": "Wien",
+        "addr:country": "AT",
         "addr:housenumber": "36",
         "addr:postcode": "1060",
         "addr:street": "Linke Wienzeile",
         "amenity": "cafe",
         "contact:email": "cafe@cafe-savoy.at",
+        "contact:facebook": "CafeSavoyVienna",
+        "contact:instagram": "cafesavoyvienna",
         "contact:phone": "+4314303304",
         "contact:website": "https://cafe-savoy.at/",
         "cuisine": "austrian;regional",
@@ -5371,6 +5374,7 @@
         "name": "Café Savoy",
         "opening_hours": "Mo-Th 10:00-01:00, Fr 10:00-02:00, Sa 09:00-02:00, Su 10:00-01:00",
         "outdoor_seating": "yes",
+        "ref:vatin": "ATU75484548",
         "start_date": "1897-01-01",
         "wheelchair": "no",
         "wikidata": "Q63095123",
@@ -21679,9 +21683,12 @@
         "lgbtq": "welcome",
         "lgbtq:signed": "yes",
         "name": "Coffee Company",
+        "opening_hours": "Mo-Su 08:30-17:30",
+        "opening_hours:url": "https://coffeecompany.nl/locations/veemarktstraat-6/",
         "source": "BAG",
         "source:date": "2014-02-11",
         "takeaway": "yes",
+        "website": "https://coffeecompany.nl/locations/veemarktstraat-6/",
         "@id": "node/2731528141",
         "@type": "node"
       }
@@ -26601,10 +26608,12 @@
         "addr:postcode": "10405",
         "addr:street": "Marienburger Straße",
         "addr:suburb": "Prenzlauer Berg",
+        "air_conditioning": "no",
         "amenity": "bar",
-        "check_date": "2026-10-21",
+        "check_date": "2026-11-29",
         "check_date:opening_hours": "2026-10-21",
         "contact:website": "http://marienhof-berlin.de/",
+        "email": "info@marienhof-berlin.de",
         "indoor_seating": "yes",
         "lgbtq": "primary",
         "name": "Marienhof",
@@ -26612,6 +26621,8 @@
         "outdoor_seating": "yes",
         "payment:mastercard": "yes",
         "payment:visa": "yes",
+        "phone": "+49 30 67515494",
+        "smoking": "yes",
         "wheelchair": "no",
         "@id": "node/3727835831",
         "@type": "node"
@@ -31122,6 +31133,31 @@
         "phone": "+44 20 7633 9194",
         "website": "https://www.pleasuredrome.com/",
         "@id": "node/4381949296",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3415441,
+          48.8703921
+        ]
+      },
+      "properties": {
+        "check_date": "2023-07-16",
+        "fee": "yes",
+        "instagram": "euromens.club",
+        "leisure": "sauna",
+        "lgbtq": "primary",
+        "lgbtq:men": "only",
+        "name": "Euro Men's Club",
+        "name:en": "Euro Men's Club",
+        "opening_hours": "Mo-Su 11:00-20::00",
+        "phone": "+33 1 42 33 92 63",
+        "website": "https://e-m-c.fr/",
+        "@id": "node/4382217690",
         "@type": "node"
       }
     },
@@ -68519,8 +68555,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.9057221,
-          40.7647463
+          -111.9057355,
+          40.7647524
         ]
       },
       "properties": {
@@ -84127,9 +84163,11 @@
         "amenity": "restaurant",
         "bar": "yes",
         "check_date": "2026-06-06",
+        "contact:bluesky": "villavida.bsky.social",
         "contact:facebook": "villavidacafe",
         "contact:instagram": "villavidacafe",
         "contact:tiktok": "villavidacafe",
+        "contact:twitter": "villavidacafe",
         "contact:youtube": "villavidacafe",
         "delivery": "no",
         "description": "Queer community café",
@@ -103804,24 +103842,24 @@
         "coordinates": [
           [
             [
-              13.6252718,
-              47.7117579
+              13.6252638,
+              47.7117558
             ],
             [
-              13.6253212,
-              47.7116898
+              13.6253202,
+              47.7116802
             ],
             [
-              13.62562,
-              47.7117877
+              13.6256315,
+              47.7117856
             ],
             [
-              13.6255707,
-              47.7118559
+              13.6255751,
+              47.7118611
             ],
             [
-              13.6252718,
-              47.7117579
+              13.6252638,
+              47.7117558
             ]
           ]
         ]
@@ -104904,71 +104942,6 @@
         "website": "https://www.revenge.co.uk/",
         "wikidata": "Q26660846",
         "@id": "way/137389409",
-        "@type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -0.1355943,
-              50.8202152
-            ],
-            [
-              -0.1356283,
-              50.8200041
-            ],
-            [
-              -0.1353932,
-              50.8199918
-            ],
-            [
-              -0.1353702,
-              50.8201816
-            ],
-            [
-              -0.1354482,
-              50.8201847
-            ],
-            [
-              -0.1354449,
-              50.8202056
-            ],
-            [
-              -0.1355943,
-              50.8202152
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "addr:city": "Brighton",
-        "addr:housenumber": "8-9",
-        "addr:postcode": "BN2 1TA",
-        "addr:street": "Marine Parade",
-        "amenity": "pub",
-        "brewery": "Guinness;various",
-        "building": "yes",
-        "building:levels": "3",
-        "contact:facebook": "CharlesStreetTap",
-        "contact:twitter": "CharlesStTapBri",
-        "email": "CharlesStreetTap.Brighton@stonegatepubs.com",
-        "fhrs:id": "352590",
-        "lgbtq": "primary",
-        "name": "Charles Street Tap",
-        "opening_hours": "Mo-We 10:00-01:00; Th-Fr 10:00-02:00; Sa 10:00-03:00; Su 11:00-01:00",
-        "operator": "Stonegate",
-        "operator:wikidata": "Q7619176",
-        "outdoor_seating": "yes",
-        "phone": "+44 1273 624091",
-        "ref:GB:uprn": "22061481;22274152",
-        "roof:colour": "green",
-        "smoking": "outside",
-        "website": "http://www.charles-street.com/",
-        "@id": "way/137389441",
         "@type": "way"
       }
     },
