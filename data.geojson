@@ -6638,8 +6638,8 @@
         "alt_name": "Kurzes Eck",
         "amenity": "bar",
         "bar": "yes",
-        "check_date": "2025-06-16",
-        "check_date:opening_hours": "2025-06-16",
+        "check_date": "2026-11-29",
+        "check_date:opening_hours": "2026-11-29",
         "contact:instagram": "https://www.instagram.com/kurze.eck/",
         "contact:phone": "+49 681 36864",
         "indoor_seating": "yes",
@@ -6648,6 +6648,7 @@
         "live_music": "yes",
         "name": "Kurze Eck",
         "opening_hours": "We-Su 19:00+; PH,Mo-Tu closed",
+        "opening_hours:signed": "no",
         "outdoor_seating": "sidewalk",
         "smoking": "outside",
         "start_date": "1989",
@@ -30669,7 +30670,7 @@
         "cuisine": "ice_cream",
         "lgbtq": "welcome",
         "name": "Molly Moon's Homemade Ice Cream - Redmond",
-        "opening_hours": "Mo-Su 12:00-23:00",
+        "opening_hours": "Su-Th 00:00-22:00; Fr,Sa 12:00-23:00",
         "outdoor_seating": "yes",
         "phone": "+1-425-869-7654",
         "website": "https://www.mollymoon.com/locations/redmond",
@@ -31933,6 +31934,7 @@
         "contact:facebook": "https://www.facebook.com/LookoutOttawa/",
         "contact:instagram": "https://www.instagram.com/thelookoutbar/",
         "email": "lookoutkb@yahoo.com",
+        "image:fotoshi": "6CIKSaPOcsqzs6psmXqLr1sb",
         "lgbtq": "primary",
         "name": "The Lookout Bar",
         "opening_hours": "Mo 14:00-22:00; Tu-Sa 14:00-02:00; Su 14:00-22:00",
@@ -51218,6 +51220,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.5915147,
+          45.8881329
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "8",
+        "addr:street": "Place du Commerce",
+        "lgbtq": "welcome",
+        "name": "Zolhera Bar Tabac",
+        "opening_hours": "Tu, Sa-Su 07:00-13:00; Mo 10:00-11:30; We-Fr 07:00-13:00, 15:00-19:00",
+        "ref:FR:SIRET": "94850323000021",
+        "shop": "newsagent",
+        "@id": "node/8043890857",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.0264164,
           49.2237166
         ]
@@ -62395,6 +62418,7 @@
         "addr:state": "MD",
         "addr:street": "Cradlerock Way",
         "amenity": "place_of_worship",
+        "check_date": "2026-11-29",
         "email": "officeasst@uucolumbia.net",
         "lgbtq": "welcome",
         "name": "Unitarian Universalist Congregation of Columbia",
@@ -127936,7 +127960,7 @@
       "properties": {
         "addr:city": "London",
         "addr:housenumber": "23",
-        "addr:postcode": "W1F 8QL",
+        "addr:postcode": "W1F 8QJ",
         "addr:street": "Poland Street",
         "amenity": "pub",
         "building": "retail",
@@ -127954,7 +127978,7 @@
         "phone": "+44 20 7734 5907",
         "ref:GB:uprn": "100023471414;10033573364",
         "source:addr": "FHRS Open Data",
-        "website": "https://www.kingsarms-soho.co.uk/london",
+        "website": "https://www.kingsarms-soho.co.uk",
         "wheelchair": "yes",
         "@id": "way/475721718",
         "@type": "way"
