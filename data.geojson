@@ -14055,7 +14055,7 @@
         "internet_access": "wlan",
         "lgbtq": "welcome",
         "name": "Penny",
-        "opening_hours": "Mo-Sa 07:00-20:00",
+        "opening_hours": "Mo-Sa 07:00-20:00; Dec 24 07:00-14:00; Dec 31 07:00-16:00",
         "self_checkout": "no",
         "shop": "supermarket",
         "wheelchair": "yes",
@@ -28359,6 +28359,7 @@
         ]
       },
       "properties": {
+        "addr:city": "Leicester",
         "addr:housenumber": "185",
         "addr:postcode": "LE1 1LA",
         "addr:street": "Charles Street",
@@ -39455,7 +39456,7 @@
         "level": "0",
         "lgbtq": "primary",
         "name": "DOT the bar",
-        "opening_hours": "TH-SU 18:00-01:00",
+        "opening_hours": "Th-Su 18:00-01:00",
         "phone": "+355676880348",
         "@id": "node/5942100385",
         "@type": "node"
@@ -85733,7 +85734,7 @@
         "level": "-1",
         "lgbtq": "primary",
         "lgbtq:men": "primary",
-        "lgbtq:trans": "primary",
+        "lgbtq:transgender": "primary",
         "lgbtq:women": "primary",
         "min_age": "20",
         "name": "H₂O₂ Bar",
@@ -93023,24 +93024,6 @@
         "shop": "erotic",
         "website": "https://www.sacredsex.com.bo/",
         "@id": "node/14262120650",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.7607196,
-          24.5458557
-        ]
-      },
-      "properties": {
-        "amenity": "community_centre",
-        "community_centre:for": "lgbtq",
-        "lgbtq": "primary",
-        "name": "مجالس محمد بن مبارك السناح",
-        "@id": "node/14262658291",
         "@type": "node"
       }
     },
@@ -154593,6 +154576,53 @@
         "opening_hours": "We-Su 10:00-18:00",
         "shop": "florist",
         "@id": "way/1574273558",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -90.0142737,
+              35.1442319
+            ],
+            [
+              -90.0142763,
+              35.1442133
+            ],
+            [
+              -90.0143091,
+              35.1439727
+            ],
+            [
+              -90.0143951,
+              35.1439805
+            ],
+            [
+              -90.0143598,
+              35.1442397
+            ],
+            [
+              -90.0142737,
+              35.1442319
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:city": "Memphis",
+        "addr:housenumber": "1382",
+        "addr:postcode": "38104",
+        "addr:state": "TN",
+        "addr:street": "Poplar Avenue",
+        "amenity": "bar",
+        "building": "yes",
+        "lgbtq": "primary",
+        "name": "The Pumping Station",
+        "@id": "way/1587550533",
         "@type": "way"
       }
     },
