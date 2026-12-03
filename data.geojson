@@ -1284,7 +1284,7 @@
         "addr:street": "Cumberland Street",
         "amenity": "bar",
         "contact:facebook": "https://www.facebook.com/masquerade.bar/",
-        "fhrs:id": "496342",
+        "fhrs:id": "2013933",
         "lgbtq": "primary",
         "name": "Masquerade Bar",
         "phone": "+44 151 236 7786",
@@ -17775,6 +17775,29 @@
         "payment:debit_cards": "yes",
         "wheelchair": "yes",
         "@id": "node/2277885156",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9922921,
+          -37.8060951
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "80",
+        "addr:street": "Hoddle Street",
+        "clothes": "leather",
+        "lgbtq": "primary",
+        "name": "Eagle Leather",
+        "opening_hours": "Mo-Sa 10:00-22:00; Su 11:00-19:00",
+        "phone": "+61 3 9417 2100",
+        "shop": "erotic",
+        "website": "https://www.eagleleather.com.au/",
+        "@id": "node/2280382053",
         "@type": "node"
       }
     },
@@ -53559,14 +53582,16 @@
       "properties": {
         "addr:city": "Manchester",
         "addr:housenumber": "29",
-        "addr:postcode": "M1 3NB",
+        "addr:postcode": "M1 3LZ",
         "addr:street": "Richmond Street",
         "amenity": "bar",
         "check_date:opening_hours": "2021-07-28",
+        "fhrs:id": "1819635",
         "lgbtq": "primary",
         "min_age": "18",
         "name": "Iconic Bar",
         "opening_hours": "Mo,Tu 15:00-23:00, We 15:00-23:30, Th 15:00-24:00, Fr 15:00-01:00, Sa 14:00-01:00, Su 14:00-23:00",
+        "source:addr": "FHRS Open Data",
         "wheelchair": "no",
         "@id": "node/8905291760",
         "@type": "node"
@@ -87641,7 +87666,7 @@
         "lgbtq": "primary",
         "min_age": "18",
         "name": "Prism",
-        "opening_hours": "Sun-Thur:22:00-02:30 • Fri-Sat:20:30-03:00",
+        "opening_hours": "Su-Th 22:00-02:30,Fr-Sa 20:30-03:00",
         "operator": "KISS & TELL LTD",
         "smoking": "outside",
         "@id": "node/13639942228",
@@ -92453,6 +92478,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.4601431,
+          43.6038219
+        ]
+      },
+      "properties": {
+        "healthcare": "counselling",
+        "healthcare:counselling": "sexual",
+        "healthcare:speciality": "psychology;naturopathy",
+        "lgbtq": "welcome",
+        "name": "Casa Lilas",
+        "phone": "+33678429714",
+        "website": "https://www.casalilastoulouse.com/",
+        "@id": "node/14159957837",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           17.0347873,
           51.1178532
         ]
@@ -97203,6 +97249,159 @@
         "wikimedia_commons": "Category:Haus Grenzwacht",
         "wikipedia": "de:Haus Grenzwacht",
         "@id": "way/35960684",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -123.2612205,
+              49.2617297
+            ],
+            [
+              -123.2609833,
+              49.2613497
+            ],
+            [
+              -123.260782,
+              49.2610264
+            ],
+            [
+              -123.2606684,
+              49.2608435
+            ],
+            [
+              -123.2610288,
+              49.2606027
+            ],
+            [
+              -123.2613121,
+              49.2605579
+            ],
+            [
+              -123.2615181,
+              49.2603226
+            ],
+            [
+              -123.2618442,
+              49.2604047
+            ],
+            [
+              -123.262003,
+              49.2603086
+            ],
+            [
+              -123.2620879,
+              49.2602483
+            ],
+            [
+              -123.2621653,
+              49.2602951
+            ],
+            [
+              -123.262488,
+              49.2600201
+            ],
+            [
+              -123.2630466,
+              49.2596666
+            ],
+            [
+              -123.2628625,
+              49.26003
+            ],
+            [
+              -123.2627643,
+              49.2603736
+            ],
+            [
+              -123.2627214,
+              49.2606386
+            ],
+            [
+              -123.2625833,
+              49.261044
+            ],
+            [
+              -123.2625026,
+              49.2614531
+            ],
+            [
+              -123.2623682,
+              49.2618268
+            ],
+            [
+              -123.2623573,
+              49.2621034
+            ],
+            [
+              -123.2623651,
+              49.2625878
+            ],
+            [
+              -123.2623505,
+              49.2630439
+            ],
+            [
+              -123.26232,
+              49.2631765
+            ],
+            [
+              -123.2623192,
+              49.2632502
+            ],
+            [
+              -123.2623618,
+              49.2633384
+            ],
+            [
+              -123.2619428,
+              49.2630879
+            ],
+            [
+              -123.2618011,
+              49.2629259
+            ],
+            [
+              -123.2617207,
+              49.262487
+            ],
+            [
+              -123.261541,
+              49.2622969
+            ],
+            [
+              -123.2613935,
+              49.2621603
+            ],
+            [
+              -123.2612436,
+              49.2620174
+            ],
+            [
+              -123.2612205,
+              49.2617297
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "clothing": "optional",
+        "lgbtq": "welcome",
+        "lifeguard": "no",
+        "name": "Wreck Beach",
+        "natural": "beach",
+        "naturism": "yes",
+        "nudism": "yes",
+        "surface": "sand",
+        "website": "https://nudebeachmap.com/places/wreck-beach/",
+        "wikidata": "Q10283669",
+        "wikipedia": "en:Wreck Beach",
+        "@id": "way/36812352",
         "@type": "way"
       }
     },
@@ -141451,6 +141650,75 @@
         "coordinates": [
           [
             [
+              -123.256034,
+              49.2564687
+            ],
+            [
+              -123.256169,
+              49.256412
+            ],
+            [
+              -123.256306,
+              49.2562408
+            ],
+            [
+              -123.2562899,
+              49.2559912
+            ],
+            [
+              -123.2558917,
+              49.2557091
+            ],
+            [
+              -123.2556659,
+              49.2555484
+            ],
+            [
+              -123.2553972,
+              49.2555545
+            ],
+            [
+              -123.2552053,
+              49.2556079
+            ],
+            [
+              -123.2553454,
+              49.2557123
+            ],
+            [
+              -123.2557707,
+              49.2558549
+            ],
+            [
+              -123.2560418,
+              49.2561297
+            ],
+            [
+              -123.256034,
+              49.2564687
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "lgbtq": "primary",
+        "lifeguard": "no",
+        "name": "Oasis Beach",
+        "natural": "beach",
+        "nudism": "yes",
+        "supervised": "no",
+        "surface": "sand",
+        "@id": "way/1038912099",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               -2.4541701,
               50.6077341
             ],
@@ -142303,7 +142571,7 @@
         "building:levels": "3",
         "check_date": "2025-08-18",
         "check_date:opening_hours": "2023-07-30",
-        "fhrs:id": "814839",
+        "fhrs:id": "1817770",
         "lgbtq": "primary",
         "name": "On Bar Manchester",
         "opening_hours:signed": "no",
