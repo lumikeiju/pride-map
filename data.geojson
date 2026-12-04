@@ -10204,6 +10204,7 @@
         "contact:instagram": "https://www.instagram.com/ccbloomsedinburgh",
         "contact:phone": "+44 131 556 9331",
         "diet:vegan": "yes",
+        "fhrs:id": "102260",
         "indoor_seating": "yes",
         "lgbtq": "primary",
         "name": "C.C. Blooms",
@@ -14538,39 +14539,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.1321408,
-          51.5143314
-        ]
-      },
-      "properties": {
-        "addr:city": "London",
-        "addr:housenumber": "62",
-        "addr:postcode": "W1D 3JN",
-        "addr:street": "Frith Street",
-        "amenity": "bar",
-        "check_date": "2025-06-17",
-        "contact:instagram": "https://www.instagram.com/circa_soho/",
-        "contact:twitter": "https://twitter.com/circa_soho",
-        "fhrs:confidence_management": "10",
-        "fhrs:hygiene": "5",
-        "fhrs:id": "413674",
-        "fhrs:local_authority_id": "01333/0062/0/002",
-        "fhrs:rating": "2",
-        "fhrs:structural": "15",
-        "lgbtq": "primary",
-        "name": "Circa",
-        "outdoor_seating": "yes",
-        "payment:american_express": "yes",
-        "website": "https://www.circasoho.com/",
-        "@id": "node/2007363135",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.1773501,
           48.775551
         ]
@@ -14885,10 +14853,12 @@
         "contact:housenumber": "1",
         "contact:instagram": "https://www.instagram.com/chezlesjumeaux",
         "contact:street": "Rue André Mercadier",
+        "indoor_seating": "yes",
         "level": "0",
         "lgbtq": "primary",
         "name": "Chez les Jumeaux",
         "opening_hours": "Su-Fr 16:00-02:00, Sa 16:00-03:00",
+        "outdoor_seating": "yes",
         "phone": "+33 5 61 42 37 82",
         "ref:FR:SIRET": "10246678600013",
         "@id": "node/2051905786",
@@ -19548,26 +19518,6 @@
         "toilets:wheelchair": "no",
         "wheelchair": "limited",
         "@id": "node/2505607998",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.6859636,
-          50.1176395
-        ]
-      },
-      "properties": {
-        "amenity": "bar",
-        "lgbtq": "primary",
-        "name": "Halo",
-        "old:website": "http://halo.server1.de/",
-        "opening_hours": "Tu-Su 14:00-23:30",
-        "wheelchair": "limited",
-        "@id": "node/2505611383",
         "@type": "node"
       }
     },
@@ -27687,7 +27637,7 @@
         "addr:postcode": "10777",
         "addr:street": "Eisenacher Straße",
         "addr:suburb": "Schöneberg",
-        "check_date": "2023-07-09",
+        "check_date": "2026-12-03",
         "clothes": "leather;men",
         "lgbtq": "primary",
         "lgbtq:men": "primary",
@@ -35421,6 +35371,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.1632145,
+          41.3835427
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "186",
+        "addr:street": "Carrer de Sepúlveda",
+        "amenity": "restaurant",
+        "check_date": "2025-02-19",
+        "contact:instagram": "https://www.instagram.com/laprincipalbcn",
+        "cuisine": "spanish",
+        "indoor_seating": "yes",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "La Principal",
+        "name:ca": "La Principal",
+        "outdoor_seating": "yes",
+        "panoramax": "ccebea40-651a-4008-93f1-2a3ffb4e365f",
+        "payment:cards": "yes",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:qr_code": "no",
+        "phone": "+34 933 25 30 89",
+        "smoking": "outside",
+        "start_date": "1918",
+        "takeaway": "yes",
+        "wheelchair": "no",
+        "@id": "node/5111789523",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.4987215,
           36.6225442
         ]
@@ -38559,6 +38546,7 @@
         "outdoor_seating": "no",
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
+        "phone": "+1-206-265-3335",
         "@id": "node/5731573723",
         "@type": "node"
       }
@@ -70117,6 +70105,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.0399683,
+          43.3323077
+        ]
+      },
+      "properties": {
+        "addr:city": "Santurtzi",
+        "addr:housenumber": "135",
+        "addr:postcode": "48980",
+        "addr:street": "Mamariga kalea",
+        "amenity": "pub",
+        "check_date": "2026-12-03",
+        "check_date:opening_hours": "2026-12-03",
+        "contact:facebook": "p/Ahizpak-Taberna-100012381244359",
+        "contact:instagram": "ahizpaktaberna",
+        "email": "miriam-saez@hotmail.com",
+        "indoor_seating": "no",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "Ahizpak",
+        "opening_hours": "Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 07:00-16:00",
+        "outdoor_seating": "yes",
+        "payment:cash": "yes",
+        "@id": "node/11666090327",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -93.2884174,
           44.9482506
         ]
@@ -73664,6 +73683,7 @@
         "addr:housenumber": "7",
         "addr:street": "Rue Clare",
         "amenity": "bar",
+        "check_date:opening_hours": "2026-11-27",
         "diet:vegan": "only",
         "diet:vegetarian": "only",
         "email": "lespreuvesducontraire@gmail.com",
@@ -73671,7 +73691,7 @@
         "lgbtq": "primary",
         "mobile": "+33 6 01 41 68 65",
         "name": "Les Preuves du Contraire",
-        "opening_hours": "We-Fr 17:00-23:00; Sa-Su 11:00-15:00",
+        "opening_hours": "We-Sa 12:00-14:30, 19:00-22:30; Su 11:00-15:00",
         "outdoor_seating": "yes",
         "ref:FR:NAF": "56.30Z",
         "ref:FR:SIREN": "921720413",
@@ -89365,6 +89385,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          144.9931597,
+          -37.8010982
+        ]
+      },
+      "properties": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "lgbtq": "primary",
+        "name": "Thorne Harbour Health",
+        "@id": "node/13879805918",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -15.5793406,
           27.7567978
         ]
@@ -91934,7 +91972,7 @@
         "image": "https://www.pgpg-speyer.de/wp-content/uploads/2022/12/Schriftzugfarbe-1-300x81.png",
         "level": "3",
         "lgbtq": "welcome",
-        "name": "Praxisgemeinschaftpsychische Gesundheit PGPG",
+        "name": "Praxisgemeinschaft psychische Gesundheit PGPG",
         "operator": "Dr. med. Elisa Palm;Dipl. Psych. Laura Braun;Ms. Sc. Nora Reis",
         "phone": "+49 6232 61000;+49 6232 6795252;+49 6232 623363",
         "website": "https://www.pgpg-speyer.de/",
@@ -104865,10 +104903,11 @@
         "fhrs:inspectiondate": "2005-07-27",
         "fhrs:rating": "3",
         "food": "no",
+        "indoor_seating": "yes",
         "lgbtq": "primary",
         "name": "The Royal Vauxhall Tavern",
         "opening_hours": "Mo-Fr 19:00-00:00; Sa 21:00-02:00; Su 14:00-00:00",
-        "outdoor_seating": "no",
+        "outdoor_seating": "yes",
         "source": "Bing",
         "website": "https://www.rvt.org.uk/",
         "wikidata": "Q7374962",
@@ -110704,6 +110743,7 @@
         "lgbtq:signed": "yes",
         "name": "Uncle Ike's",
         "opening_hours": "Mo-Su 08:00-23:45",
+        "phone": "+1-206-330-0498",
         "shop": "cannabis",
         "start_date": "2020",
         "website": "https://ikes.com/locations/olive-way/",
@@ -132785,24 +132825,24 @@
         "coordinates": [
           [
             [
-              -0.322532,
-              48.9225559
+              -0.3225802,
+              48.9225963
             ],
             [
-              -0.3225679,
-              48.9225035
+              -0.3226463,
+              48.9224995
             ],
             [
-              -0.3222263,
-              48.9224026
+              -0.3223587,
+              48.9224146
             ],
             [
-              -0.3221904,
-              48.9224551
+              -0.3222926,
+              48.9225113
             ],
             [
-              -0.322532,
-              48.9225559
+              -0.3225802,
+              48.9225963
             ]
           ]
         ]
@@ -132813,10 +132853,10 @@
         "addr:postcode": "14700",
         "addr:street": "Route de la Libération",
         "amenity": "community_centre",
-        "building": "yes",
+        "building": "public",
         "community_centre:for": "lgbtq",
         "lgbtq": "primary",
-        "name": "Salle des fêtes",
+        "name": "Salle René d'Oilliamson",
         "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2018",
         "@id": "way/660294608",
         "@type": "way"
