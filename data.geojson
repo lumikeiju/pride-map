@@ -2673,12 +2673,14 @@
         "addr:postcode": "01099",
         "addr:street": "Jordanstraße",
         "amenity": "cafe",
+        "changing_table": "no",
         "check_date:opening_hours": "2026-02-06",
         "diet:vegetarian": "no",
         "lgbtq": "welcome",
         "name": "Valentino",
         "opening_hours": "Su-Th 15:00-01:00, Fr,Sa 15:00-02:00",
         "opening_hours:signed": "no",
+        "smoking": "no",
         "wheelchair": "no",
         "@id": "node/381082199",
         "@type": "node"
@@ -4219,6 +4221,33 @@
         "name": "The Church",
         "wheelchair": "yes",
         "@id": "node/529054267",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8584681,
+          -31.9488161
+        ]
+      },
+      "properties": {
+        "access": "customers",
+        "addr:housenumber": "81",
+        "addr:postcode": "6003",
+        "addr:state": "WA",
+        "addr:street": "James Street",
+        "addr:suburb": "Northbridge",
+        "amenity": "nightclub",
+        "contact:facebook": "connectionsnightclub",
+        "lgbtq": "primary",
+        "name": "Connections Nightclub",
+        "smoking": "no",
+        "wikidata": "Q119288939",
+        "wikipedia": "en:Connections (Nightclub)",
+        "@id": "node/530785705",
         "@type": "node"
       }
     },
@@ -14493,6 +14522,8 @@
         "addr:housenumber": "18",
         "addr:postcode": "1010",
         "addr:street": "Weihburggasse",
+        "contact:facebook": "kaiserbruendlvienna",
+        "contact:instagram": "kaiserbruendl_vienna",
         "email": "office@kaiserbruendl.at",
         "leisure": "sauna",
         "lgbtq": "primary",
@@ -14501,6 +14532,7 @@
         "name:pl": "Cesarska sauna",
         "opening_hours": "Su-Fr 14:00-24:00; Sa 14:00-02:00",
         "phone": "+43 1 4302216",
+        "ref:vatin": "ATU75484548",
         "website": "https://kaiserbruendl.at/",
         "wheelchair": "no",
         "wikidata": "Q190203",
@@ -16766,6 +16798,8 @@
         "lgbtq": "welcome",
         "name": "Twice Sold Tales",
         "opening_hours": "Mo-Su 11:00-20:00",
+        "phone": "+1-206-324-2421",
+        "second_hand": "only",
         "shop": "books",
         "website": "https://www.twicesoldtales.com/",
         "wheelchair": "yes",
@@ -58744,31 +58778,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.271174,
-          37.8046486
-        ]
-      },
-      "properties": {
-        "addr:city": "Oakland",
-        "addr:housenumber": "102",
-        "addr:postcode": "94612",
-        "addr:state": "CA",
-        "addr:street": "Frank H. Ogawa Plaza",
-        "amenity": "restaurant",
-        "lgbtq": "primary",
-        "name": "Comfort Collective",
-        "was:amenity": "bar",
-        "was:name": "CouchDate;Slug;Downtown Wine Merchants",
-        "website": "https://www.eatdrinkcomfort.com/",
-        "@id": "node/9804944034",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           105.8482069,
           21.0252886
         ]
@@ -72737,6 +72746,10 @@
         "lgbtq": "welcome",
         "lgbtq:signed": "yes",
         "name": "Solidcore",
+        "opening_hours": "Mo-Su 05:30-19:00",
+        "phone": "+1-206-594-4434",
+        "sport": "pilates",
+        "website": "https://solidcore.co/studios/capitol-hill",
         "@id": "node/11974443109",
         "@type": "node"
       }
@@ -77425,6 +77438,7 @@
         "addr:postcode": "98102",
         "addr:state": "WA",
         "addr:street": "Broadway East",
+        "addr:unit": "1008A",
         "amenity": "cafe",
         "check_date": "2026-11-14",
         "contact:instagram": "https://www.instagram.com/seasmith.xyz/",
@@ -77444,6 +77458,7 @@
         "payment:cash": "yes",
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
+        "phone": "+1-206-468-8819",
         "website": "https://www.seasmith.xyz/",
         "@id": "node/12550129812",
         "@type": "node"
@@ -82877,6 +82892,32 @@
         "outdoor_seating": "yes",
         "website": "https://honeyfurrybar.com/",
         "@id": "node/13070261580",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8615157,
+          -31.9450096
+        ]
+      },
+      "properties": {
+        "access": "customers",
+        "addr:housenumber": "369",
+        "addr:street": "William Street",
+        "check_date": "2026-05-20",
+        "fee": "yes",
+        "leisure": "sauna",
+        "lgbtq": "primary",
+        "male": "only",
+        "male:transgender": "yes",
+        "name": "Perth Steam Works",
+        "opening_hours": "Su-Th 12:00-00:00; Fr-Sa 12:00-04:00",
+        "website": "https://www.perthsteamworks.com.au",
+        "@id": "node/13070807491",
         "@type": "node"
       }
     },
@@ -105990,6 +106031,61 @@
         "lgbtq": "primary",
         "name": "El Bajo",
         "@id": "way/147106233",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8624258,
+              -31.950084
+            ],
+            [
+              115.8626773,
+              -31.9501973
+            ],
+            [
+              115.8625379,
+              -31.9504199
+            ],
+            [
+              115.8622864,
+              -31.9503066
+            ],
+            [
+              115.8624258,
+              -31.950084
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:floor": "G",
+        "addr:housenumber": "50",
+        "addr:postcode": "6000",
+        "addr:street": "Beaufort Street",
+        "addr:suburb": "Perth",
+        "air_conditioning": "yes",
+        "amenity": "pub",
+        "check_date": "2026-02-02",
+        "internet_access": "no",
+        "level": "0",
+        "lgbtq": "primary",
+        "lgbtq:signed": "yes",
+        "name": "Court Hotel",
+        "opening_hours": "Su-Tu 12:00-22:00; We-Th 12:00-24:00; Fr 11:00-02:00; Sa 12:00-02:00",
+        "outdoor_seating": "no",
+        "phone": "+61 8 9328 5292",
+        "website": "https://thecourt.com.au/",
+        "wheelchair": "yes",
+        "wikidata": "Q81383322",
+        "wikimedia_commons": "Category:Court Hotel, Perth",
+        "wikipedia": "en:Court Hotel",
+        "@id": "way/147950122",
         "@type": "way"
       }
     },
