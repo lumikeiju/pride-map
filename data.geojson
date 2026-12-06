@@ -18443,6 +18443,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.3842973,
+          43.2921022
+        ]
+      },
+      "properties": {
+        "addr:city": "Marseille",
+        "addr:housenumber": "13",
+        "addr:postcode": "13006",
+        "addr:street": "Place Notre-Dame-du-Mont",
+        "amenity": "restaurant",
+        "lgbtq": "welcome",
+        "name": "Beans Marseille Brunch",
+        "phone": "+33744883135",
+        "website": "https://beansmarseille.com/",
+        "@id": "node/2376480395",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.4706059,
           51.3149505
         ]
@@ -31167,7 +31190,7 @@
         "lgbtq:men": "only",
         "name": "Euro Men's Club",
         "name:en": "Euro Men's Club",
-        "opening_hours": "Mo-Su 11:00-20::00",
+        "opening_hours": "Mo-Su 11:00-20:00",
         "phone": "+33 1 42 33 92 63",
         "website": "https://e-m-c.fr/",
         "@id": "node/4382217690",
@@ -34845,30 +34868,6 @@
         "website": "https://www.blackcirclebrewing.com/",
         "wheelchair": "limited",
         "@id": "node/4976290558",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -94.5907579,
-          39.060861
-        ]
-      },
-      "properties": {
-        "addr:housenumber": "3700",
-        "addr:postcode": "64111",
-        "addr:street": "Broadway Boulevard",
-        "amenity": "restaurant",
-        "cuisine": "american",
-        "lgbtq": "primary",
-        "name": "Hamburger Mary's",
-        "opening_hours": "Tu,We 17:00-21:00, Th 17:00-23:30, Fr 17:00-01:30, Sa 10:30-01:30, Su 10:30-16:00",
-        "phone": "+1-816-842-1919",
-        "website": "https://www.hamburgermarys.com/kc/",
-        "@id": "node/4991376528",
         "@type": "node"
       }
     },
@@ -95431,6 +95430,25 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9261845,
+          50.9529318
+        ]
+      },
+      "properties": {
+        "amenity": "community_centre",
+        "community_centre:for": "community_centre:for=lgbtq",
+        "lgbtq": "primary",
+        "name": "Queertopia Studio",
+        "website": "https://www.queertopia.studio/",
+        "@id": "node/14435816579",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
@@ -105933,11 +105951,19 @@
         "addr:postcode": "FY1 2AX",
         "addr:street": "Dickson Road",
         "amenity": "theatre",
-        "building": "yes",
+        "building": "cinema",
         "fhrs:id": "738970",
+        "heritage": "2",
+        "heritage:name": "Odeon Cinema",
+        "heritage:operator": "Historic England",
         "lgbtq": "welcome",
+        "listed_status": "Grade II",
         "name": "Funny Girls",
+        "ref:GB:nhle": "1225407",
+        "start_date": "1939",
         "website": "https://www.funnygirlsshow.co.uk",
+        "wikidata": "Q5509368",
+        "wikipedia": "en:Funny Girls (burlesque bar)",
         "@id": "way/146613556",
         "@type": "way"
       }
@@ -155027,6 +155053,56 @@
         "lgbtq": "primary",
         "name": "The Pumping Station",
         "@id": "way/1587550533",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -94.5909371,
+              39.0607512
+            ],
+            [
+              -94.5909253,
+              39.060979
+            ],
+            [
+              -94.5906943,
+              39.0609717
+            ],
+            [
+              -94.5907061,
+              39.060744
+            ],
+            [
+              -94.5907775,
+              39.0607462
+            ],
+            [
+              -94.5909371,
+              39.0607512
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "3700",
+        "addr:postcode": "64111",
+        "addr:street": "Broadway Boulevard",
+        "amenity": "restaurant",
+        "cuisine": "american",
+        "indoor": "room",
+        "level": "0",
+        "lgbtq": "primary",
+        "name": "Hamburger Mary's",
+        "opening_hours": "Tu,We 17:00-21:00, Th 17:00-23:30, Fr 17:00-01:30, Sa 10:30-01:30, Su 10:30-16:00",
+        "phone": "+1-816-842-1919",
+        "website": "https://www.hamburgermarys.com/kc/",
+        "@id": "way/1590307717",
         "@type": "way"
       }
     },
