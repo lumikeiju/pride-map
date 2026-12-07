@@ -1322,8 +1322,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.9887186,
-          53.4084577
+          -2.9887248,
+          53.4084581
         ]
       },
       "properties": {
@@ -1339,7 +1339,6 @@
         "lgbtq": "primary",
         "name": "The Navy Bar",
         "phone": "+44 151 231 1456",
-        "postal_code": "L1 6AA",
         "source:addr": "FHRS Open Data",
         "website": "http://www.navybarliverpool.co.uk/",
         "@id": "node/308766622",
@@ -25297,36 +25296,6 @@
         "phone": "+1-203- 789-1915",
         "website": "https://168yorkstreetcafe.com/",
         "@id": "node/3447489914",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -76.6327925,
-          39.3308241
-        ]
-      },
-      "properties": {
-        "addr:city": "Baltimore",
-        "addr:country": "US",
-        "addr:housenumber": "1001 A",
-        "addr:postcode": "21211",
-        "addr:state": "MD",
-        "addr:street": "West 36th Street",
-        "check_date": "2022-10-28",
-        "level": "-1",
-        "lgbtq": "welcome",
-        "lgbtq:signed": "yes",
-        "name": "Love Is Love",
-        "opening_hours": "Mo-We off; Th-Su 11:00-19:00",
-        "shop": "gift",
-        "source:lgbtq": "\"LGBTQ Allies\" decal on window",
-        "website": "https://shoploveislove.com/",
-        "wheelchair": "no",
-        "@id": "node/3447564350",
         "@type": "node"
       }
     },
@@ -85284,6 +85253,31 @@
         "start_date": "2019",
         "website": "https://www.laturba.cat/orgull-vallenc/",
         "@id": "node/13339481112",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8203371,
+          -31.9468668
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "516",
+        "addr:street": "Hay Street",
+        "check_date": "2026-12-06",
+        "contact:email": "NMEDSS@health.wa.gov.au",
+        "entrance": "yes",
+        "government": "administrative",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "North Metropolitan Eating Disorders Specialist Service",
+        "office": "government",
+        "short_name": "NMEDSS",
+        "@id": "node/13340522100",
         "@type": "node"
       }
     },
