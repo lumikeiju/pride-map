@@ -7788,8 +7788,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.888122,
-          52.3607475
+          4.8881703,
+          52.3607798
         ]
       },
       "properties": {
@@ -12732,6 +12732,8 @@
         "cuisine": "italian",
         "lgbtq": "welcome",
         "name": "La Casa di Madonna",
+        "opening_hours": "Mo-Su 12:00-24:00",
+        "opening_hours:url": "https://casadimadonna.nl/reservations/",
         "source": "BAG",
         "source:date": "2014-02-11",
         "website": "https://casadimadonna.nl",
@@ -14087,6 +14089,7 @@
         "opening_hours": "Mo-Sa 07:00-20:00; Dec 24 07:00-14:00; Dec 31 07:00-16:00",
         "self_checkout": "no",
         "shop": "supermarket",
+        "surveillance": "indoor",
         "wheelchair": "yes",
         "@id": "node/1934118699",
         "@type": "node"
@@ -61432,8 +61435,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.0490328,
-          47.8044243
+          13.0490025,
+          47.8044078
         ]
       },
       "properties": {
@@ -61456,6 +61459,7 @@
         "level": "0",
         "lgbtq": "welcome",
         "lgbtq:signed": "yes",
+        "mapillary": "1545674120024508",
         "name": "Ratio Coffee",
         "opening_hours": "Mo-Su,PH 08:00-18:00",
         "operator": "Ratio Coffee e.U.",
@@ -76199,7 +76203,7 @@
         "addr:street": "15th Avenue",
         "check_date": "2025-05-03",
         "contact:email": "innkeeper@seattlegaslightinn.com",
-        "contact:phone": "+1-206-267-0531",
+        "contact:phone": "+1-206-627-0531",
         "contact:website": "https://seattlegaslightinn.com/",
         "lgbtq": "welcome",
         "lgbtq:signed": "yes",
@@ -77730,30 +77734,6 @@
         "opening_hours": "Mo,Fr 14:00-17:00; Tu,Sa 11:00-14:00; We-Th 17:00-20:00",
         "website": "https://www.outontheshelf.com/about/",
         "@id": "node/12604695215",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9672689,
-          56.4635935
-        ]
-      },
-      "properties": {
-        "addr:city": "Dundee",
-        "addr:postcode": "DD1 2EX",
-        "addr:street": "St Andrews Street",
-        "disused:amenity": "nightclub",
-        "fhrs:id": "1275804",
-        "lgbtq": "primary",
-        "min_age": "18",
-        "name": "POUT",
-        "opening_hours": "CLOSED DOWN",
-        "source:addr": "FHRS Open Data",
-        "@id": "node/12605068829",
         "@type": "node"
       }
     },
@@ -113423,6 +113403,68 @@
         "outdoor_seating": "yes",
         "source": "survey",
         "@id": "way/231920950",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              135.5018887,
+              34.6727005
+            ],
+            [
+              135.5018849,
+              34.6723626
+            ],
+            [
+              135.5021281,
+              34.6723608
+            ],
+            [
+              135.5021285,
+              34.6723968
+            ],
+            [
+              135.5020642,
+              34.6723972
+            ],
+            [
+              135.5020676,
+              34.6726991
+            ],
+            [
+              135.5018887,
+              34.6727005
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:block_number": "5",
+        "addr:city": "大阪市中央区",
+        "addr:county": "中央区",
+        "addr:housenumber": "30",
+        "addr:neighbourhood": "心斎橋筋一丁目",
+        "addr:postcode": "542-0085",
+        "addr:province": "大阪府",
+        "addr:quarter": "心斎橋筋",
+        "addr:suburb": "中央区",
+        "amenity": "nightclub",
+        "building": "service",
+        "contact:instagram": "https://www.instagram.com/crazyland_by_cheval/",
+        "lgbtq": "primary",
+        "min_age": "20",
+        "name": "CHEVAL Osaka",
+        "opening_hours": "Tu-Su 21:00-4:00",
+        "operator": "Crazyland",
+        "smoking": "separated",
+        "source": "GSI/KIBAN 2500;NARO",
+        "source_ref": "http://wiki.osm.org/wiki/GSI_KIBAN",
+        "@id": "way/233238805",
         "@type": "way"
       }
     },
