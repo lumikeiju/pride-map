@@ -1381,19 +1381,12 @@
       "properties": {
         "addr:housenumber": "5",
         "addr:street": "Südstraße",
-        "amenity": "bar",
+        "amenity": "community_centre",
         "check_date": "2026-08-15",
         "check_date:opening_hours": "2026-04-12",
-        "email": "juku-halle@mail.de",
+        "community_centre": "cultural_centre",
         "lgbtq": "welcome",
         "name": "Karola Konvoi",
-        "opening_hours": "Fr 19:00-01:00",
-        "outdoor_seating": "no",
-        "payment:cards": "no",
-        "payment:cash": "yes",
-        "payment:credit_cards": "no",
-        "payment:debit_cards": "no",
-        "smoking": "yes",
         "wheelchair": "no",
         "@id": "node/311198001",
         "@type": "node"
@@ -4399,6 +4392,10 @@
         "delivery": "no",
         "description": "Funky alley & bar hosts DJs plus music & theater performers while serving a simple American menu.",
         "diet:vegetarian": "yes",
+        "image:menu": "cf87da48-155d-43a6-9ec1-06e3cee0285d",
+        "image:menu:0": "c46234f0-0717-4e84-93b7-cf5877923df1",
+        "image:menu:1": "73d88b1d-98d9-47e1-bc87-cf3119f35cd6",
+        "image:menu:2": "c08459d1-dd5a-4549-8d86-d49f87003c15",
         "indoor_seating": "yes",
         "internet_access": "wlan",
         "internet_access:fee": "no",
@@ -9698,6 +9695,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          115.8579231,
+          -31.9543732
+        ]
+      },
+      "properties": {
+        "addr:floor": "2",
+        "brand": "Dangerfield",
+        "brand:website": "https://dangerfield.com.au/",
+        "brand:wikidata": "Q119220880",
+        "check_date": "2026-12-06",
+        "clothes": "women",
+        "email": "noreply@dangerfield.com.au",
+        "internet_access": "no",
+        "level": "1",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "Dangerfield",
+        "opening_hours": "Mo-Th,Sa 09:00-17:00; Fr 09:00-19:00; Su 11:00-16:00",
+        "operator": "Factory X Pty Ltd",
+        "operator:ref:abn": "51 078 151 667",
+        "operator:type": "private",
+        "payment:cash": "yes",
+        "payment:debit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+61 8 9322 1020",
+        "shop": "clothes",
+        "website": "https://dangerfield.com.au/",
+        "wheelchair": "yes",
+        "@id": "node/1361238026",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.448261,
           52.503615
         ]
@@ -14087,6 +14122,14 @@
         "lgbtq": "welcome",
         "name": "Penny",
         "opening_hours": "Mo-Sa 07:00-20:00; Dec 24 07:00-14:00; Dec 31 07:00-16:00",
+        "operator": "PENNY Markt GmbH",
+        "payment:american_express": "yes",
+        "payment:cash": "yes",
+        "payment:girocard": "yes",
+        "payment:maestro": "yes",
+        "payment:mastercard": "yes",
+        "payment:v_pay": "yes",
+        "payment:visa": "yes",
         "self_checkout": "no",
         "shop": "supermarket",
         "surveillance": "indoor",
@@ -36513,6 +36556,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          115.7466322,
+          -32.0546266
+        ]
+      },
+      "properties": {
+        "brand": "Dangerfield",
+        "brand:wikidata": "Q119220880",
+        "check_date": "2026-12-08",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "Dangerfield",
+        "shop": "clothes",
+        "@id": "node/5321921315",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.7083405,
           35.6907831
         ]
@@ -40572,13 +40636,13 @@
         ]
       },
       "properties": {
-        "addr:city": "Orléans",
-        "addr:housenumber": "28B",
-        "addr:postcode": "45000",
-        "addr:street": "Rue Sainte-Anne",
         "amenity": "community_centre",
         "community_centre": "club_home",
         "community_centre:for": "lgbtq",
+        "contact:city": "Orléans",
+        "contact:housenumber": "28B",
+        "contact:postcode": "45000",
+        "contact:street": "Rue Sainte-Anne",
         "image": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/2f/44/86/6a/3304-4d6b-94fe-20799cee7dcd.jpg",
         "lgbtq": "primary",
         "name": "Centre LGBT Orléans - GAGL 45",
@@ -86513,6 +86577,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          115.8579842,
+          -31.954162
+        ]
+      },
+      "properties": {
+        "air_conditioning": "yes",
+        "changing_table": "no",
+        "check_date": "2026-12-06",
+        "clothes": "women",
+        "currency:AUD": "yes",
+        "internet_access": "no",
+        "level": "2",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "Gorman",
+        "opening_hours": "Mo 12:00-16:00; Tu-Th,Sa 10:00-17:00; Fr 10:00-19:00",
+        "payment:cash": "yes",
+        "payment:debit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+61 8 9481 5970",
+        "second_hand": "no",
+        "shop": "clothes",
+        "stroller": "yes",
+        "toilets": "no",
+        "toilets:menstrual_products": "no",
+        "toilets:wheelchair": "no",
+        "website": "https://gormanshop.com.au/",
+        "wheelchair": "yes",
+        "@id": "node/13535883195",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -66.1654155,
           -17.3669577
         ]
@@ -94601,7 +94703,7 @@
         "addr:street": "104 Street NW",
         "addr:unit": "5",
         "appointment": "only",
-        "contact:instagram": "https://www.instagram.com/gentle.outlaws.yeg",
+        "contact:instagram": "https://www.instagram.com/gentle.outlaws.hair",
         "diet:vegan": "only",
         "email": "gentle.outlaws@gmail.com",
         "female": "yes",
@@ -95417,6 +95519,23 @@
         "name": "Queertopia Studio",
         "website": "https://www.queertopia.studio/",
         "@id": "node/14435816579",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2392687,
+          4.4437769
+        ]
+      },
+      "properties": {
+        "amenity": "bar",
+        "lgbtq": "primary",
+        "name": "La Tienda de Jose",
+        "@id": "node/14465881032",
         "@type": "node"
       }
     },
@@ -106086,6 +106205,113 @@
         "wikimedia_commons": "Category:Court Hotel, Perth",
         "wikipedia": "en:Court Hotel",
         "@id": "way/147950122",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8643382,
+              -31.9526595
+            ],
+            [
+              115.8643571,
+              -31.9526729
+            ],
+            [
+              115.8643409,
+              -31.9527082
+            ],
+            [
+              115.8643573,
+              -31.9527137
+            ],
+            [
+              115.8643364,
+              -31.9527584
+            ],
+            [
+              115.8642607,
+              -31.9529203
+            ],
+            [
+              115.8642167,
+              -31.9529055
+            ],
+            [
+              115.864193,
+              -31.9529561
+            ],
+            [
+              115.8642371,
+              -31.952971
+            ],
+            [
+              115.8642002,
+              -31.9530499
+            ],
+            [
+              115.8641891,
+              -31.9530737
+            ],
+            [
+              115.8639675,
+              -31.9529992
+            ],
+            [
+              115.864016,
+              -31.9528953
+            ],
+            [
+              115.86406,
+              -31.9529101
+            ],
+            [
+              115.8640832,
+              -31.9528604
+            ],
+            [
+              115.8640392,
+              -31.9528456
+            ],
+            [
+              115.864107,
+              -31.9527007
+            ],
+            [
+              115.8643382,
+              -31.9526595
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "300",
+        "addr:postcode": "6000",
+        "addr:state": "WA",
+        "addr:street": "Wellington Street",
+        "addr:suburb": "Perth",
+        "amenity": "social_facility",
+        "building": "yes",
+        "description": "The name means Perth Pathway to Housing in the Noongar language.",
+        "internet_access": "no",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "Boorloo Bidee Mia",
+        "operator": "Wungening Aboriginal Corporation",
+        "operator:type": "community",
+        "operator:wikidata": "Q141888139",
+        "roof:shape": "flat",
+        "social_facility": "assisted_living",
+        "social_facility:for": "homeless",
+        "website": "https://www.wungening.com.au/how-we-help/housing-homelessness/",
+        "wheelchair": "yes",
+        "wikidata": "Q56054069",
+        "@id": "way/148358743",
         "@type": "way"
       }
     },
