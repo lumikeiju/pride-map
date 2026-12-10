@@ -642,6 +642,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.4061933,
+          53.6321708
+        ]
+      },
+      "properties": {
+        "amenity": "pub",
+        "check_date": "2026-10-08",
+        "contact:facebook": "https://facebook.com/bierpubbennob",
+        "lgbtq": "welcome",
+        "name": "Benno B.",
+        "wheelchair": "no",
+        "@id": "node/277448522",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.4566212,
           52.5102582
         ]
@@ -4649,14 +4669,19 @@
         "addr:state": "MN",
         "addr:street": "Lyndale Avenue South",
         "amenity": "cafe",
-        "check_date": "2026-09-13",
+        "branch": "Whittier",
+        "check_date": "2026-12-09",
         "check_date:opening_hours": "2026-09-13",
         "indoor_seating": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "customers",
         "lgbtq": "welcome",
         "name": "SK Coffee",
         "opening_hours": "Mo-Fr 07:30-17:00; Sa 08:00-17:00; Su 08:00-16:00",
         "outdoor_seating": "yes",
+        "phone": "+1 612-870-6114",
         "source": "local_knowledge",
+        "website": "https://skcoffeeplease.com",
         "@id": "node/577471645",
         "@type": "node"
       }
@@ -4960,22 +4985,37 @@
         ]
       },
       "properties": {
+        "addr:city": "Paris",
         "addr:housenumber": "18",
+        "addr:postcode": "75004",
         "addr:street": "Rue des Archives",
-        "amenity": "cafe",
+        "amenity": "restaurant",
         "check_date": "2026-06-16",
         "contact:facebook": "https://www.facebook.com/lesmarronniers75004/",
         "contact:instagram": "https://www.instagram.com/marronnier_s/",
         "contact:tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d786517-Reviews-Les_Marronniers-Paris_Ile_de_France.html",
-        "contact:website": "https://cartes.opossum.pro/marronniers/",
         "cuisine": "french",
+        "description": "Café-brasserie parisienne située au cœur du Marais, au 18 rue des Archives à Paris. Cuisine française, terrasse, petits-déjeuners, déjeuner, dîner et café au comptoir à 1 €. Ouvert tous les jours de 7h à 2h.",
+        "diet:gluten_free": "yes",
+        "diet:halal": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "dog": "yes",
+        "indoor": "yes",
         "indoor_seating": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
         "lgbtq": "primary",
         "name": "Les Marronniers",
         "name:fr": "Les Marronniers",
-        "opening_hours": "Mo-Su 09:00-02:00",
+        "opening_hours": "Mo-Su 07:00-02:00",
         "outdoor_seating": "yes",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
         "phone": "+33 1 40 27 87 72",
+        "website": "https://wiicmenu-qrcode.com/app/restaurantWebSite.php?resto=1336",
         "@id": "node/599513369",
         "@type": "node"
       }
@@ -7039,30 +7079,6 @@
         "outdoor_seating": "no",
         "wheelchair": "limited",
         "@id": "node/886089509",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5437916,
-          28.4167591
-        ]
-      },
-      "properties": {
-        "addr:housenumber": "24",
-        "addr:street": "Avenida de la Familia Betancourt y Molina",
-        "amenity": "nightclub",
-        "contact:facebook": "https://www.facebook.com/AndersonGayBar/",
-        "lgbtq": "primary",
-        "name": "Anderson Gay Pub & Show Bar",
-        "opening_hours": "Mo off; Tu-Th 21:00-02:00; Fr,Sa 21:00-04:00; Su off",
-        "phone": "+34 922 96 67 34",
-        "smoking": "outside",
-        "wheelchair": "no",
-        "@id": "node/886089767",
         "@type": "node"
       }
     },
@@ -21488,10 +21504,13 @@
         "addr:street": "Achterom",
         "amenity": "cafe",
         "check_date": "2023-05-13",
+        "check_date:opening_hours": "2026-12-08",
         "lgbtq": "primary",
         "name": "Cafe 't Achterom",
+        "opening_hours": "Mo-We 16:00-01:00, Th-Sa 16:00-02:00, Su 15:00-24:00",
         "source": "BAG",
         "source:date": "2014-02-11",
+        "source:opening_hours": "website",
         "@id": "node/2722492960",
         "@type": "node"
       }
@@ -24044,7 +24063,7 @@
         "lgbtq": "welcome",
         "name": "TABOO",
         "note": "同志友善店家, 週三：19:00-01:00 週五、週六：22:00-04:00",
-        "opening_hours": "We 19:00-1:00; Fr-Sa 22:00-4:00",
+        "opening_hours": "We 19:00-01:00; Fr-Sa 22:00-04:00",
         "phone": "+886-2-2518-1119",
         "@id": "node/3225050608",
         "@type": "node"
@@ -24406,7 +24425,7 @@
         "amenity": "bar",
         "lgbtq": "welcome",
         "name": "Secret",
-        "opening_hours": "PM 09:30 - AM 04:00",
+        "opening_hours": "21:30-04:00",
         "@id": "node/3283427053",
         "@type": "node"
       }
@@ -27848,7 +27867,7 @@
         "addr:postcode": "55408",
         "addr:state": "MN",
         "addr:street": "West Lake Street",
-        "check_date": "2025-11-17",
+        "check_date": "2026-12-09",
         "check_date:opening_hours": "2025-11-17",
         "level": "0",
         "lgbtq": "welcome",
@@ -95542,6 +95561,48 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9314207,
+          54.6039402
+        ]
+      },
+      "properties": {
+        "amenity": "nightclub",
+        "lgbtq": "primary",
+        "name": "Anthology Ni",
+        "@id": "node/14471798477",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4273349,
+          37.784233
+        ]
+      },
+      "properties": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "66",
+        "addr:postcode": "94109",
+        "addr:state": "CA",
+        "addr:street": "Cleary Court",
+        "addr:unit": "1407",
+        "amenity": "bar",
+        "lgbtq": "primary",
+        "min_age": "21",
+        "name": "Boysverse",
+        "opening_hours": "Mo-Su 18:00-04:30",
+        "@id": "node/14472507003",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
@@ -118071,7 +118132,9 @@
         "check_date:diet:kosher": "2025-09-29",
         "check_date:diet:vegetarian": "2025-09-29",
         "check_date:smoking": "2025-02-02",
+        "contact:email": "info@gasthaus-gruener-baum.de",
         "contact:phone": "+49 175 8862118",
+        "contact:website": "https://www.gasthaus-gruener-baum.de/",
         "cuisine": "regional;german",
         "description": "Café, Bar und Restaurant mit durchgehendem Betrieb und Abendgastronomie",
         "diet:halal": "no",
