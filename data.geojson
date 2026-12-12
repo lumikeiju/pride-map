@@ -19938,6 +19938,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.1065367,
+          55.8753558
+        ]
+      },
+      "properties": {
+        "female": "yes",
+        "lgbtq": "welcome",
+        "male": "yes",
+        "name": "Modello Salon",
+        "opening_hours": "Tu,We,Fr 09:00-18:00; Th 10:00-20:00; Sa 09:00-16:00",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "shop": "hairdresser",
+        "wheelchair": "yes",
+        "@id": "node/2525071025",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.9240237,
           52.4050866
         ]
@@ -27848,6 +27872,7 @@
         "payment:cash": "yes",
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
+        "ref:vatin": "ATU19434404",
         "shop": "chemist",
         "website": "https://bipa.at",
         "wheelchair": "yes",
@@ -28310,26 +28335,6 @@
         "website": "https://www.thebeautifulidea.gay/",
         "wheelchair": "limited",
         "@id": "node/3894506448",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.1826424,
-          48.6874622
-        ]
-      },
-      "properties": {
-        "addr:housenumber": "47",
-        "amenity": "community_centre",
-        "community_centre:for": "lgbtq",
-        "lgbtq": "primary",
-        "name": "Équinoxe",
-        "source": "survey",
-        "@id": "node/3905700760",
         "@type": "node"
       }
     },
@@ -95553,6 +95558,49 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.0698827,
+          55.8932618
+        ]
+      },
+      "properties": {
+        "amenity": "social_facility",
+        "lgbtq": "welcome",
+        "name": "Lothians Veterans Centre",
+        "social_facility:for": "veteran",
+        "@id": "node/14449545340",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0688144,
+          55.8937849
+        ]
+      },
+      "properties": {
+        "addr:city": "Dalkeith",
+        "addr:housenumber": "11",
+        "addr:postcode": "EH22 1AL",
+        "addr:street": "St Andrew Street",
+        "healthcare": "yes",
+        "healthcare:speciality": "psychiatry",
+        "lgbtq": "welcome",
+        "name": "Number 11",
+        "old_name": "Dalkeith Social Work Centre",
+        "operator": "Milothian Council",
+        "phone": "+44 131 285 9600",
+        "@id": "node/14452989457",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -75.2392687,
           4.4437769
         ]
@@ -95604,6 +95652,30 @@
         "name": "Boysverse",
         "opening_hours": "Mo-Su 18:00-04:30",
         "@id": "node/14472507003",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1826943,
+          48.6874753
+        ]
+      },
+      "properties": {
+        "amenity": "community_centre",
+        "community_centre:for": "lgbtq",
+        "contact:twitter": "@equinoxe_asso",
+        "contact:website": "https://equinoxe54.com/",
+        "lgbtq": "primary",
+        "name": "Equinoxe",
+        "office": "association",
+        "official_name": "Equinoxe - Centre LGBTI+ Lorraine Sud",
+        "source": "survey",
+        "wikidata": "Q65752917",
+        "@id": "node/14481645294",
         "@type": "node"
       }
     },
@@ -104211,24 +104283,24 @@
         "coordinates": [
           [
             [
-              -93.2521494,
-              44.9746252
+              -93.2521642,
+              44.9746344
             ],
             [
-              -93.2522202,
-              44.9746554
+              -93.252235,
+              44.9746646
             ],
             [
-              -93.2521133,
-              44.9747807
+              -93.2521281,
+              44.9747899
             ],
             [
-              -93.2520426,
-              44.9747505
+              -93.2520574,
+              44.9747597
             ],
             [
-              -93.2521494,
-              44.9746252
+              -93.2521642,
+              44.9746344
             ]
           ]
         ]
@@ -114518,6 +114590,65 @@
         "phone": "+1-217-819-6102",
         "source:url": "https://www.news-gazette.com/business/agriculture/its-your-business-prairie-fruits-farm-launches-kickstarter-to-furnish-new-facility/article_45f1fc10-bb84-4d58-b3a3-354686fc8f75.html",
         "@id": "way/245340125",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.0694231,
+              55.8928359
+            ],
+            [
+              -3.0692846,
+              55.8930285
+            ],
+            [
+              -3.0693769,
+              55.8930513
+            ],
+            [
+              -3.0693443,
+              55.8930975
+            ],
+            [
+              -3.0694503,
+              55.8931415
+            ],
+            [
+              -3.0695415,
+              55.8930709
+            ],
+            [
+              -3.0696172,
+              55.8930033
+            ],
+            [
+              -3.0696826,
+              55.8928901
+            ],
+            [
+              -3.0694231,
+              55.8928359
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:city": "Dalkeith",
+        "addr:housenumber": "21",
+        "addr:street": "Eskdaill Court",
+        "amenity": "community_centre",
+        "building": "yes",
+        "lgbtq": "welcome",
+        "name": "One Dalkeith",
+        "operator": "One Dalkeith",
+        "website": "https://onedalkeith.info/",
+        "@id": "way/245557772",
         "@type": "way"
       }
     },
@@ -126837,6 +126968,72 @@
         "start_date": "1914",
         "website": "https://www.thebritbarlb.com/",
         "@id": "way/440271964",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.0699687,
+              55.894661
+            ],
+            [
+              -3.0700554,
+              55.8947215
+            ],
+            [
+              -3.0701325,
+              55.8946867
+            ],
+            [
+              -3.0699556,
+              55.8945633
+            ],
+            [
+              -3.0698775,
+              55.8945089
+            ],
+            [
+              -3.0698004,
+              55.8945436
+            ],
+            [
+              -3.0699687,
+              55.894661
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:city": "Dalkeith",
+        "addr:housename": "Oxfam Shop Dalkeith",
+        "addr:housenumber": "87",
+        "addr:postcode": "EH22 1JA",
+        "addr:street": "High Street",
+        "branch": "Dalkeith",
+        "brand": "Oxfam",
+        "brand:wikidata": "Q267941",
+        "building": "yes",
+        "building:levels": "3",
+        "email": "oxfamshopf5706@oxfam.org.uk",
+        "lgbtq": "welcome",
+        "name": "Oxfam",
+        "name:ja": "オックファム",
+        "name:zh-Hans": "乐施会",
+        "opening_hours": "Mo-Fr 09:30-16:30; Sa 10:00-16:00",
+        "operator": "Oxfam",
+        "payment:cash": "yes",
+        "phone": "+44 131 660 4185",
+        "second_hand": "yes",
+        "shop": "charity",
+        "source": "Bing, survey",
+        "website": "https://www.oxfam.org.uk/shops/oxfam-shop-dalkeith/",
+        "wheelchair": "yes",
+        "@id": "way/440516027",
         "@type": "way"
       }
     },
@@ -157637,6 +157834,255 @@
         "wikidata": "Q1059013",
         "wikipedia": "en:Old South Church",
         "@id": "relation/11201377",
+        "@type": "relation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.1066029,
+              55.8789102
+            ],
+            [
+              -3.106382,
+              55.8787803
+            ],
+            [
+              -3.1063723,
+              55.8787855
+            ],
+            [
+              -3.1062681,
+              55.8787242
+            ],
+            [
+              -3.1061366,
+              55.8787958
+            ],
+            [
+              -3.1060515,
+              55.8787809
+            ],
+            [
+              -3.1060111,
+              55.8786755
+            ],
+            [
+              -3.1059362,
+              55.8786845
+            ],
+            [
+              -3.10594,
+              55.8786944
+            ],
+            [
+              -3.1058807,
+              55.8787016
+            ],
+            [
+              -3.1058488,
+              55.8787054
+            ],
+            [
+              -3.1058598,
+              55.8787341
+            ],
+            [
+              -3.1057335,
+              55.8787493
+            ],
+            [
+              -3.1057192,
+              55.878712
+            ],
+            [
+              -3.1055747,
+              55.8787295
+            ],
+            [
+              -3.1055322,
+              55.8786187
+            ],
+            [
+              -3.1056332,
+              55.8786065
+            ],
+            [
+              -3.1056023,
+              55.878526
+            ],
+            [
+              -3.1054657,
+              55.8785425
+            ],
+            [
+              -3.1054435,
+              55.8784846
+            ],
+            [
+              -3.1054902,
+              55.878479
+            ],
+            [
+              -3.1054695,
+              55.8784252
+            ],
+            [
+              -3.1057514,
+              55.8783912
+            ],
+            [
+              -3.105748,
+              55.8783826
+            ],
+            [
+              -3.1058206,
+              55.8783739
+            ],
+            [
+              -3.1058239,
+              55.8783825
+            ],
+            [
+              -3.1059761,
+              55.8783641
+            ],
+            [
+              -3.1059651,
+              55.8783354
+            ],
+            [
+              -3.1061596,
+              55.8783119
+            ],
+            [
+              -3.1063292,
+              55.8783418
+            ],
+            [
+              -3.1065025,
+              55.8783743
+            ],
+            [
+              -3.1066477,
+              55.8784596
+            ],
+            [
+              -3.1066294,
+              55.8784694
+            ],
+            [
+              -3.1067354,
+              55.8785317
+            ],
+            [
+              -3.1067494,
+              55.8785242
+            ],
+            [
+              -3.1067971,
+              55.8785523
+            ],
+            [
+              -3.1067817,
+              55.8785605
+            ],
+            [
+              -3.1069898,
+              55.8786829
+            ],
+            [
+              -3.1068441,
+              55.8787609
+            ],
+            [
+              -3.1067743,
+              55.8787198
+            ],
+            [
+              -3.1066675,
+              55.8787769
+            ],
+            [
+              -3.1067554,
+              55.8788286
+            ],
+            [
+              -3.1066029,
+              55.8789102
+            ]
+          ],
+          [
+            [
+              -3.1066443,
+              55.8786399
+            ],
+            [
+              -3.1065363,
+              55.8786977
+            ],
+            [
+              -3.1064344,
+              55.8786378
+            ],
+            [
+              -3.1065424,
+              55.87858
+            ],
+            [
+              -3.106579,
+              55.8786015
+            ],
+            [
+              -3.1066443,
+              55.8786399
+            ]
+          ],
+          [
+            [
+              -3.105835,
+              55.8785826
+            ],
+            [
+              -3.105804,
+              55.8785016
+            ],
+            [
+              -3.1058667,
+              55.8784941
+            ],
+            [
+              -3.1059457,
+              55.8784845
+            ],
+            [
+              -3.1059768,
+              55.8785655
+            ],
+            [
+              -3.105835,
+              55.8785826
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:city": "Bonnyrigg",
+        "addr:housenumber": "109-111",
+        "addr:postcode": "EH19 2ET",
+        "addr:street": "High Street",
+        "amenity": "doctors",
+        "building": "yes",
+        "building:levels": "1",
+        "healthcare": "doctor",
+        "lgbtq": "welcome",
+        "name": "Bonnyrigg Health Centre",
+        "type": "multipolygon",
+        "@id": "relation/12711950",
         "@type": "relation"
       }
     },
