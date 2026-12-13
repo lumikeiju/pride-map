@@ -3528,6 +3528,7 @@
         "opening_hours": "Tu-Th 18:00-02:00; Fr, Sa 18:00-04:00",
         "outdoor_seating": "yes",
         "smoking": "yes",
+        "website": "http://www.smartcafe.at/",
         "wheelchair": "limited",
         "@id": "node/444884075",
         "@type": "node"
@@ -10307,12 +10308,16 @@
       "properties": {
         "amenity": "restaurant",
         "check_date": "2026-06-23",
+        "contact:instagram": "sixtarestaurant",
         "cuisine": "austrian;diner;regional",
+        "email": "sixt2005@gmail.com",
         "indoor_seating": "yes",
         "lgbtq": "primary",
         "name": "Sixta",
         "opening_hours": "Tu-Su 18:00-24:00",
         "outdoor_seating": "parklet",
+        "phone": "+43 1 5852856",
+        "ref:vatin": "ATU67260527",
         "smoking": "outside",
         "website": "http://www.sixta-restaurant.at",
         "wheelchair": "yes",
@@ -10444,6 +10449,7 @@
         "addr:housenumber": "1311",
         "addr:postcode": "H2L 2H4",
         "addr:street": "Rue Sainte-Catherine Est",
+        "check_date:opening_hours": "2026-12-12",
         "lgbtq": "primary",
         "lgbtq:queer": "welcome",
         "name": "Priape",
@@ -18820,9 +18826,11 @@
       },
       "properties": {
         "amenity": "nightclub",
+        "check_date:opening_hours": "2026-12-12",
         "lgbtq": "primary",
         "name": "Cabaret Mado",
         "opening_hours": "PH,Mo-Su 16:00-03:00",
+        "opening_hours:signed": "no",
         "source": "local_knowledge",
         "wheelchair": "limited",
         "@id": "node/2429838122",
@@ -23082,6 +23090,7 @@
         "addr:housenumber": "1111",
         "addr:street": "Rue Sainte-Catherine Est",
         "amenity": "bar",
+        "check_date:opening_hours": "2026-12-12",
         "indoor_seating": "yes",
         "lgbtq": "primary",
         "name": "Campus",
@@ -25928,6 +25937,7 @@
         "check_date": "2026-07-15",
         "check_date:diet:vegan": "2025-09-07",
         "check_date:diet:vegetarian": "2025-09-07",
+        "contact:europeancoffeetrip": "https://europeancoffeetrip.com/cafe/kaffemik-vienna/",
         "contact:facebook": "kaffemik.at",
         "contact:instagram": "kaffemikcoffee",
         "contact:mastodon": "@kaffemik@neubau.social",
@@ -27279,23 +27289,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.9323948,
-          50.6826284
+          10.9323574,
+          50.6826292
         ]
       },
       "properties": {
+        "addr:city": "Ilmenau",
+        "addr:housenumber": "2",
+        "addr:postcode": "98693",
+        "addr:street": "Max-Planck-Ring",
         "amenity": "nightclub",
         "check_date:contact:website": "2026-11-01",
+        "contact:instagram": "https://www.instagram.com/bhd.club.ilmenau/",
         "contact:website": "https://bhd.club/",
-        "entrance": "yes",
         "lgbtq": "welcome",
-        "name": "BH-Club",
-        "opening_hours": "Tu,Th 21:00-02:00, Sa 22:00-03:00",
+        "name": "bhd-Studentenclub",
+        "opening_hours": "Th 21:00-03:00, Sa 22:00-03:00",
         "operator": "Ilmenauer Studentenclub e.V.",
         "smoking": "no",
         "toilets:wheelchair": "no",
         "wheelchair": "limited",
-        "wikidata": "Q1658982",
         "wikipedia": "de:Ilmenauer Studentenclub",
         "@id": "node/3781905657",
         "@type": "node"
@@ -33447,6 +33460,7 @@
       "properties": {
         "addr:city": "Burnaby",
         "addr:housenumber": "4700",
+        "addr:postcode": "V5H 4M1",
         "addr:province": "BC",
         "addr:street": "Kingsway",
         "addr:unit": "E3",
@@ -33456,11 +33470,11 @@
         "level": "1",
         "lgbtq": "welcome",
         "lgbtq:signed": "yes",
-        "name": "Winners",
-        "opening_hours": "Mo-Sa 09:00-21:00; Su 10:00-21:00",
+        "name": "Winners Homesense",
+        "opening_hours": "Mo 09:00-22:00; Tu-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-21:00",
         "phone": "+1-604-430-3457",
         "shop": "kitchenware;clothes",
-        "website": "https://www.winners.ca/en/storelocator?store=372",
+        "website": "https://www.winners.ca/en/storelocator?store=372;https://www.homesense.ca/en/storelocator?store=49&chain=90",
         "wheelchair": "yes",
         "@id": "node/4730148496",
         "@type": "node"
@@ -48754,6 +48768,7 @@
       },
       "properties": {
         "books": "queer;feminist",
+        "check_date:opening_hours": "2026-12-13",
         "contact:facebook": "librairieasoi.e",
         "contact:housenumber": "16",
         "contact:instagram": "librairieasoi.e",
@@ -66791,6 +66806,7 @@
         "indoor_seating": "no",
         "lgbtq": "primary",
         "name": "Mistr Bear",
+        "opening_hours": "Mo-We 11:00-18:00; Th-Sa 11:00-21:00; Su 12:00-18:00",
         "outdoor_seating": "no",
         "shop": "erotic",
         "takeaway": "only",
@@ -66810,6 +66826,7 @@
       "properties": {
         "lgbtq": "primary",
         "name": "Armada",
+        "opening_hours": "Su-Tu 11:00-19:00; We 11:00-21:00; Th-Sa 11:00-22:00",
         "shop": "erotic",
         "@id": "node/11108812969",
         "@type": "node"
@@ -88787,23 +88804,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.4260022,
-          42.2855518
-        ]
-      },
-      "properties": {
-        "amenity": "bar",
-        "lgbtq": "primary",
-        "name": "El Casino",
-        "@id": "node/13716075768",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.0853007,
           45.7755901
         ]
@@ -95676,6 +95676,53 @@
         "source": "survey",
         "wikidata": "Q65752917",
         "@id": "node/14481645294",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.450534,
+          -28.0891627
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "33",
+        "addr:street": "James Street",
+        "check_date": "2026-12-12",
+        "lgbtq": "welcome",
+        "name": "Meat On James Street",
+        "shop": "butcher",
+        "source:lgbtq": "pride logo in footer of website",
+        "website": "https://www.meatonjamesst.com.au/",
+        "@id": "node/14483102656",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2481575,
+          49.2130091
+        ]
+      },
+      "properties": {
+        "addr:city": "Neckarsulm",
+        "addr:housenumber": "40",
+        "addr:postcode": "74172",
+        "addr:street": "Geschwister-Scholl-Weg",
+        "lgbtq": "primary",
+        "min_age": "12",
+        "name": "M´Schmitts erotik",
+        "opening_hours": "Immer",
+        "operator": "Manuel Schmidtt",
+        "payment:contactless": "yes",
+        "shop": "erotic",
+        "@id": "node/14483587248",
         "@type": "node"
       }
     },
