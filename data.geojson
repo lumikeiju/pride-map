@@ -3359,6 +3359,8 @@
         "branch": "Pilgramgasse",
         "brand": "Felzl",
         "check_date": "2026-05-26",
+        "contact:facebook": "FelzlDerBaecker",
+        "contact:instagram": "felzl",
         "email": "office@felzl.at",
         "indoor_seating": "limited",
         "internet_access": "wlan",
@@ -3407,6 +3409,7 @@
         "capacity": "40",
         "check_date": "2025-11-15",
         "community_centre:for": "homosexual",
+        "contact:facebook": "HOSI.Wien",
         "cuisine": "toasts",
         "indoor_seating": "yes",
         "lgbtq": "primary",
@@ -3414,6 +3417,7 @@
         "name": "Gugg",
         "opening_hours": "Tu,We,Fr 19:00-24:00, Th 17:30-22:00",
         "outdoor_seating": "no",
+        "ref:vatin": "ATU64602914",
         "website": "https://www.hosiwien.at/gugg/",
         "wheelchair": "yes",
         "@id": "node/423005412",
@@ -4659,6 +4663,46 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -97.7245043,
+          30.3185317
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "221",
+        "addr:postcode": "78751",
+        "addr:street": "West North Loop Boulevard",
+        "amenity": "cafe",
+        "changing_table": "no",
+        "cuisine": "coffee_shop",
+        "handwashing:soap": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "Epoch Coffee",
+        "opening_hours": "24/7",
+        "outdoor_seating": "yes",
+        "toilets": "yes",
+        "toilets:disposal": "flush",
+        "toilets:fee": "no",
+        "toilets:gender_segregated": "no",
+        "toilets:hands_drying": "paper_towel",
+        "toilets:handwashing": "yes",
+        "toilets:panoramax": "19b87135-357a-443f-827e-01d0129550af",
+        "toilets:paper_supplied": "yes",
+        "toilets:position": "seated",
+        "toilets:supervised": "no",
+        "toilets:wash": "no",
+        "website": "https://www.epochcoffee.com/",
+        "@id": "node/573843025",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -93.287828,
           44.959018
         ]
@@ -5436,6 +5480,7 @@
         "contact:phone": "+4314303304",
         "contact:website": "https://cafe-savoy.at/",
         "cuisine": "austrian;regional",
+        "highchair": "yes",
         "indoor_seating": "yes",
         "internet_access": "wlan",
         "internet_access:fee": "no",
@@ -6198,6 +6243,36 @@
         "name": "Men To Men MTM",
         "website": "https://mentomenbar.blogspot.com/",
         "@id": "node/750035307",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0268211,
+          38.9171577
+        ]
+      },
+      "properties": {
+        "addr:city": "Washington",
+        "addr:housenumber": "2001",
+        "addr:postcode": "20001",
+        "addr:state": "DC",
+        "addr:street": "11th Street Northwest",
+        "amenity": "nightclub",
+        "contact:facebook": "https://www.facebook.com/IconUStreet/",
+        "contact:instagram": "https://www.instagram.com/iconustreet/",
+        "dataset": "address",
+        "dcgis:lot": "0080",
+        "dcgis:square": "0332",
+        "email": "iconustreet@gmail.com",
+        "lgbtq": "primary",
+        "name": "Icon",
+        "phone": "+1-202-869-0008",
+        "source": "dcgis",
+        "@id": "node/750467823",
         "@type": "node"
       }
     },
@@ -10035,7 +10110,7 @@
         "addr:suburb": "Prenzlauer Berg",
         "amenity": "pub",
         "brewery": "yes",
-        "check_date": "2026-07-24",
+        "check_date": "2026-12-14",
         "check_date:toilets:wheelchair": "2026-07-24",
         "contact:email": "flax.berlin@mailbox.org",
         "contact:facebook": "https://www.facebook.com/flax.berlin",
@@ -10353,6 +10428,7 @@
         "opening_hours": "We-Sa 17:00-24:00; Su 15:00-22:00",
         "operator": "R.O.P.P. – Republic of Patta Patta KG",
         "outdoor_seating": "no",
+        "ref:vatin": "ATU74076545",
         "start_date": "2019-03-08",
         "website": "https://www.ropp.at/",
         "@id": "node/1439072547",
@@ -10390,6 +10466,7 @@
       },
       "properties": {
         "amenity": "swingerclub",
+        "contact:instagram": "lmcvienna.hardon",
         "contact:twitter": "https://twitter.com/LMCVienna",
         "fetish": "yes",
         "fetish:leather": "yes",
@@ -20130,6 +20207,8 @@
         "amenity": "bar",
         "brewery": "Stiegl;Pilsner;Kozel",
         "check_date:opening_hours": "2026-08-16",
+        "contact:facebook": "hivevie",
+        "contact:instagram": "hive_vie",
         "indoor_seating": "yes",
         "lgbtq": "welcome",
         "min_age": "16",
@@ -20137,6 +20216,7 @@
         "old_name": "Red Carpet;Gärtnerinsel",
         "opening_hours": "Su-Th 17:00-02:00, Fr,Sa 17:00-04:00",
         "outdoor_seating": "parklet",
+        "ref:vatin": "ATU75534209",
         "website": "https://the-hive.at/",
         "wheelchair": "yes",
         "@id": "node/2568290640",
@@ -25941,6 +26021,7 @@
         "contact:facebook": "kaffemik.at",
         "contact:instagram": "kaffemikcoffee",
         "contact:mastodon": "@kaffemik@neubau.social",
+        "contact:youtube": "kaffemikcoffeeroasters",
         "cuisine": "coffee_shop;pastry",
         "diet:vegan": "yes",
         "diet:vegetarian": "yes",
@@ -31138,7 +31219,7 @@
         "lgbtq": "only",
         "lgbtq:men": "only",
         "name": "The Pipeworks",
-        "opening_hours": "Mo-We 11:00-22:00; Th 11:00-24:00; Fr 11:00-24:00; Sa-Su 24:00-24:00",
+        "opening_hours": "Mo-We 11:00-22:00; Th 11:00-24:00; Fr 11:00-24:00; Sa-Su 00:00-24:00",
         "phone": "+44 141 5525502",
         "website": "https://thepipeworks.com/",
         "@id": "node/4375777989",
@@ -36466,7 +36547,6 @@
         "amenity": "bar",
         "brewery": "yes;various",
         "check_date": "2025-01-19",
-        "description": "Roomy watering hole offering 60 tap beers, pizza slices & old-school pinball & video games.",
         "indoor_seating": "yes",
         "level": "0, 1",
         "lgbtq": "welcome",
@@ -36478,7 +36558,7 @@
         "outdoor_seating": "yes",
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
-        "phone": "+1 612-823-3487",
+        "phone": "+1-612-823-3487",
         "website": "http://updownmpls.com",
         "@id": "node/5292660098",
         "@type": "node"
@@ -38244,6 +38324,7 @@
         "addr:street": "Rüdigergasse",
         "check_date": "2025-06-27",
         "contact:facebook": "https://facebook.com/roemersaunavienna/",
+        "contact:instagram": "romersauna_vienna",
         "email": "office@roemersauna.at",
         "fee": "yes",
         "leisure": "sauna",
@@ -38254,6 +38335,7 @@
         "opening_hours": "Su-Th 11:00-24:00; Fr-Sa 11:00-04:00",
         "operator": "Adrian Gastro GmbH",
         "phone": "+43 1 8907898",
+        "ref:vatin": "ATU75484548",
         "website": "https://roemersauna.at/",
         "@id": "node/5629470518",
         "@type": "node"
@@ -50822,6 +50904,7 @@
         "addr:housenumber": "3",
         "addr:postcode": "1201",
         "addr:street": "Rue Lissignol",
+        "air_conditioning": "no",
         "amenity": "bar",
         "contact:facebook": "lepharegeneve",
         "contact:instagram": "le_phare_cafe_geneve_",
@@ -51829,6 +51912,9 @@
         "addr:unit": "1/7",
         "amenity": "social_facility",
         "check_date": "2025-12-08",
+        "contact:facebook": "COURAGE.Wien",
+        "contact:instagram": "courage.austria",
+        "contact:youtube": "QUEERESBILDUNGSZENTRUM",
         "level": "0",
         "lgbtq": "primary",
         "name": "Beratungsstelle Courage",
@@ -67716,6 +67802,8 @@
         "clothes": "men;leather",
         "contact:facebook": "gaytstore",
         "contact:instagram": "gaytstore_",
+        "contact:tiktok": "Gaytstore",
+        "contact:twitter": "gaytstore",
         "contact:whatsapp": "+436763401671",
         "email": "office@gaytstore.at",
         "level": "0",
@@ -85442,12 +85530,14 @@
         "community_centre": "youth_centre",
         "contact:facebook": "backonstage5",
         "contact:instagram": "backonstage5",
+        "contact:youtube": "wienerjugendzentren",
         "description": "Mobile Jugendarbeit Margareten",
         "email": "backonstage5@jugendzentren.at",
         "level": "0",
         "lgbtq": "welcome",
         "lgbtq:signed": "yes",
         "name": "Back on Stage 5",
+        "opening_hours": "We,Fr 12:00-21:00; Th 16:00-18:00; Sa 13:00-20:00",
         "opening_hours:signed": "no",
         "phone": "+43 676 897060452",
         "website": "https://jugendzentren.at/bos5",
@@ -91803,6 +91893,7 @@
         ]
       },
       "properties": {
+        "addr:city": "Wien",
         "addr:floor": "0",
         "addr:housenumber": "19",
         "addr:postcode": "1060",
@@ -91829,6 +91920,7 @@
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
         "phone": "+43 670 2080673",
+        "ref:vatin": "ATU78011839",
         "reservation": "yes",
         "takeaway": "yes",
         "toilets": "yes",
@@ -98357,6 +98449,72 @@
         "name": "Dorothy's",
         "opening_hours": "We-Sa 18:00-01:00",
         "@id": "way/48993767",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.985752,
+              49.4714131
+            ],
+            [
+              10.9858662,
+              49.4715211
+            ],
+            [
+              10.9861168,
+              49.4714092
+            ],
+            [
+              10.9860026,
+              49.4713012
+            ],
+            [
+              10.9859336,
+              49.4713326
+            ],
+            [
+              10.9857833,
+              49.471399
+            ],
+            [
+              10.985752,
+              49.4714131
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:city": "Fürth",
+        "addr:country": "DE",
+        "addr:housenumber": "9",
+        "addr:postcode": "90762",
+        "addr:street": "Theresienstraße",
+        "amenity": "community_centre",
+        "architect": "Josef Zizler",
+        "building": "yes",
+        "community_centre": "youth_centre",
+        "community_centre:for": "juvenile;lgbtq",
+        "heritage": "4",
+        "heritage:operator": "BLfD",
+        "indoor_seating": "yes",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "Connect&Zett9 Jugendeinrichtung",
+        "opening_hours": "Tu 18:00-22:00; Th 18:00-22:00",
+        "operator": "Stadt Fürth",
+        "outdoor_seating": "no",
+        "ref:BLfD": "D-5-63-000-1069",
+        "roof:shape": "hipped",
+        "source:lgbtq": "https://zett9.jimdofree.com/%C3%BCber-uns/code-of-conduct/",
+        "website": "http://zett9.de",
+        "wikidata": "Q41421144",
+        "@id": "way/49790699",
         "@type": "way"
       }
     },
