@@ -10395,6 +10395,7 @@
         "ref:vatin": "ATU67260527",
         "smoking": "outside",
         "website": "http://www.sixta-restaurant.at",
+        "website:menu": "http://sixta-restaurant.com/speisekarte.html",
         "wheelchair": "yes",
         "@id": "node/1439055403",
         "@type": "node"
@@ -15594,7 +15595,7 @@
         "addr:street": "Mehringdamm",
         "addr:suburb": "Kreuzberg",
         "alt_name": "Boiler Sauna Berlin",
-        "check_date": "2026-11-24",
+        "check_date": "2026-12-14",
         "check_date:opening_hours": "2025-09-11",
         "email": "info@boiler-berlin.de",
         "fee": "yes",
@@ -15605,7 +15606,7 @@
         "male": "only",
         "name": "Boiler",
         "name:de": "Boiler",
-        "opening_hours": "Mo-Th 12:00-06:00, Fr 12:00-24:00, Sa 00:00-00:00, Su 00:00-00:00, Mo 00:00-06:00",
+        "opening_hours": "Mo-Th 12:00-06:00, Mo,Fr 00:00-06:00, Fr 12:00-24:00; Sa-Su 00:00-24:00; PH \"Öffnungszeiten an Feiertagen können abweichen\"",
         "operator": "Boiler Berlin Sauna GmbH",
         "payment:mastercard": "yes",
         "payment:visa": "yes",
@@ -22885,6 +22886,7 @@
         "addr:postcode": "NG1 3AL",
         "addr:street": "Broad Street",
         "amenity": "clinic",
+        "check_date": "2026-12-14",
         "email": "not-tr.gender-services@nhs.net",
         "entrance": "yes",
         "healthcare": "clinic",
@@ -22895,6 +22897,7 @@
         "operator": "Nottinghamshire Healthcare NHS Trust",
         "phone": "+44 1158 760160",
         "phone:patients": "+44 2078 325813",
+        "smoking": "no",
         "website": "https://www.nottinghamshirehealthcare.nhs.uk/nottingham-centre-for-transgender-health",
         "wikidata": "Q26538711",
         "@id": "node/2919107810",
@@ -26258,13 +26261,8 @@
         "addr:province": "QC",
         "addr:street": "Rue Beaubien Est",
         "amenity": "bar",
-        "check_date": "2024-07-16",
         "lgbtq": "primary",
         "name": "Notre-Dame-Des-Quilles",
-        "opening_hours": "Mo-Fr 17:00-03:00; Sa-Su 16:00-23:00",
-        "payment:cash": "yes",
-        "phone": "+1 514 757 7415",
-        "website": "https://www.facebook.com/notredamedesquilles/",
         "@id": "node/3625893198",
         "@type": "node"
       }
@@ -62566,10 +62564,11 @@
         "lgbtq": "primary",
         "live_music": "yes",
         "name": "Q Club",
-        "opening_hours": "Fr-Sa 24:00-05:00",
+        "opening_hours": "Fr-Sa 23:59-05:00",
         "operator": "Q21 SRLS",
         "ref:vatin": "IT10673590963",
         "smoking": "outside",
+        "website": "https://qclubmilano.com/",
         "wheelchair": "yes",
         "@id": "node/10102820608",
         "@type": "node"
@@ -78027,6 +78026,7 @@
         "addr:postcode": "NG1 3AL",
         "addr:street": "Broad Street",
         "amenity": "clinic",
+        "check_date": "2026-12-14",
         "email": "healthshop@nottshc.nhs.uk",
         "healthcare": "clinic",
         "healthcare:speciality": "sexual_health;needle_exchange;emergency;emergency_contraception;lgbt",
@@ -78054,6 +78054,7 @@
         "addr:postcode": "NG1 1FH",
         "addr:street": "Hockley",
         "amenity": "arts_centre",
+        "check_date": "2026-12-14",
         "lgbtq": "welcome",
         "name": "The Carousel",
         "website": "https://www.thecarousel.uk/",
@@ -79590,11 +79591,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.7188756,
-          51.0508757
+          3.7188948,
+          51.050834
         ]
       },
       "properties": {
+        "addr:housenumber": "24",
+        "addr:postcode": "9000",
+        "addr:street": "Gebroeders Vandeveldestraat",
         "contact:email": "cutpastepaint@hotmail.com",
         "contact:facebook": "cutpastepaint",
         "contact:instagram": "cutpastepaint",
@@ -79616,6 +79620,7 @@
         "start_date": "2007",
         "strapline": "Awesome hairdressing",
         "unisex": "yes",
+        "website": "https://www.cutpastepaint.be",
         "wheelchair": "no",
         "@id": "node/12815136598",
         "@type": "node"
@@ -90321,6 +90326,34 @@
         "phone": "+1-212-741-9641",
         "website": "https://tys.nyc",
         "@id": "node/13976267583",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.2072362,
+          40.1104107
+        ]
+      },
+      "properties": {
+        "addr:city": "Urbana",
+        "addr:housenumber": "300",
+        "addr:postcode": "61801",
+        "addr:state": "IL",
+        "addr:street": "South Broadway Avenue",
+        "addr:unit": "142",
+        "amenity": "bar",
+        "check_date": "2026-12-14",
+        "contact:instagram": "the.cosmo.urbana",
+        "contact:website": "https://thecosmourbana.com",
+        "lgbtq": "primary",
+        "name": "The Cosmo Urbana",
+        "note": "Formerly Devotion Vintage Store.",
+        "opening_hours": "Su-We 17:00-24:00; Th,Fr 17:00-01:00; Sa 10:00-01:00",
+        "@id": "node/13984590665",
         "@type": "node"
       }
     },
@@ -116951,63 +116984,6 @@
         "coordinates": [
           [
             [
-              -1.1416837,
-              52.9545778
-            ],
-            [
-              -1.1418499,
-              52.9544662
-            ],
-            [
-              -1.141785,
-              52.9544047
-            ],
-            [
-              -1.1417528,
-              52.9543866
-            ],
-            [
-              -1.1417163,
-              52.9544141
-            ],
-            [
-              -1.1415702,
-              52.9545223
-            ],
-            [
-              -1.1416837,
-              52.9545778
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "addr:city": "Nottingham",
-        "addr:housenumber": "1",
-        "addr:postcode": "NG1 1EX",
-        "addr:street": "Lennox Street",
-        "building": "yes",
-        "leisure": "sauna",
-        "lgbtq": "primary",
-        "name": "CS2",
-        "old_fhrs:id": "707716",
-        "opening_hours": "Mo-Sa 12:00-20:00; Su 12:00-19:00",
-        "phone": "+44 115 9598 603",
-        "ref:GB:uprn": "200001385297",
-        "source": "Copied from node",
-        "source:addr": "Companies House open data",
-        "website": "http://www.cs2sauna.com/",
-        "@id": "way/273387360",
-        "@type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               -6.2647534,
               53.3437891
             ],
@@ -117846,6 +117822,7 @@
         "amenity": "pub",
         "building": "pub",
         "building:levels": "2",
+        "check_date": "2026-12-14",
         "email": "debbie@newforesters.com",
         "fhrs:id": "216806",
         "lgbtq": "primary",
@@ -118137,11 +118114,13 @@
         "addr:postcode": "WC1N 1AB",
         "addr:street": "Marchmont Street",
         "building": "yes",
-        "check_date": "2026-02-28",
+        "check_date": "2026-12-14",
         "contact:email": "sales@gaystheword.co.uk",
+        "contact:facebook": "gaystheword",
+        "contact:instagram": "gaysthewordbookshop",
         "lgbtq": "primary",
         "name": "Gay's The Word",
-        "opening_hours": "Mo-Sa 10:00-18:30;Su 14:00-18:00",
+        "opening_hours": "Tu-Sa 11:00-18:00; Su 13:00-18:00",
         "shop": "books",
         "website": "https://www.gaystheword.co.uk/",
         "wikidata": "Q5528519",
@@ -132800,8 +132779,8 @@
               53.1743369
             ],
             [
-              -4.3466744,
-              53.1740271
+              -4.3467246,
+              53.1739605
             ],
             [
               -4.3469971,
