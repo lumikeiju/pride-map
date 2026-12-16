@@ -12685,22 +12685,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.9029138,
-          41.1154208
-        ]
-      },
-      "properties": {
-        "amenity": "parking",
-        "lgbtq:cruising": "yes",
-        "@id": "node/1733906697",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.3126,
           47.6150995
         ]
@@ -13845,7 +13829,8 @@
         "addr:postcode": "10243",
         "addr:street": "Am Wriezener Bahnhof",
         "addr:suburb": "Friedrichshain",
-        "amenity": "bar",
+        "amenity": "nightclub",
+        "check_date": "2026-12-15",
         "contact:website": "http://lab-oratory.de/",
         "darkroom": "yes",
         "fetish:leather": "yes",
@@ -45648,6 +45633,7 @@
         ]
       },
       "properties": {
+        "a": "coworking_space",
         "addr:city": "Berlin",
         "addr:country": "DE",
         "addr:housenumber": "31-32",
@@ -45659,9 +45645,9 @@
         "community_centre:for": "lgbtq",
         "contact:email": "info@stretch-village.org",
         "contact:facebook": "https://www.facebook.com/village.berlin/",
-        "contact:website": "https://www.village.berlin/",
+        "contact:website": "https://wearevillage.org/",
         "lgbtq": "primary",
-        "name": "Village.Berlin",
+        "name": "we are village",
         "@id": "node/6873175597",
         "@type": "node"
       }
@@ -49798,29 +49784,6 @@
         "name": "MYR78 Bar",
         "opening_hours": "17:00-06:00",
         "@id": "node/7785133444",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          120.9781677,
-          14.5931453
-        ]
-      },
-      "properties": {
-        "check_date": "2022-08-13",
-        "contact:email": "diwata.familia@gmail.com",
-        "contact:facebook": "facebook.com/uniteddiwatafamilia",
-        "contact:phone": "+63 995 457 2359;+63 926 163 6825",
-        "fixme:office": "association",
-        "lgbtq": "primary",
-        "name": "United Diwata Familia - Youth Serving Organization",
-        "note": "2022-08-14. No such office found in this area. None of the buildings here are appropriate for commercial use. Is the POI location incorrect?",
-        "opening_hours": "20:00-00:00",
-        "@id": "node/7785133445",
         "@type": "node"
       }
     },
@@ -60254,7 +60217,7 @@
         "addr:street": "Auguststraße",
         "brand": "Müller & Egerer",
         "brand:wikidata": "Q64140618",
-        "check_date": "2024-08-23",
+        "check_date": "2026-12-15",
         "contact:website": "https://www.mueller-egerer.de/filialen/oldenburg-auguststrasse-7-august-carree/",
         "indoor_seating": "yes",
         "internet_access": "wlan",
@@ -68259,30 +68222,6 @@
         "source": "臺南市政府",
         "wheelchair": "yes",
         "@id": "node/11276661498",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.5725857,
-          47.6271439
-        ]
-      },
-      "properties": {
-        "addr:city": "Lottstetten",
-        "addr:housenumber": "40",
-        "addr:postcode": "79807",
-        "addr:street": "Hauptstraße",
-        "amenity": "nightclub",
-        "lgbtq": "primary",
-        "min_age": "80",
-        "name": "Glorias Lusthölle",
-        "opening_hours": "Mo-Su 12:00-00:00",
-        "smoking": "dedicated",
-        "@id": "node/11281764884",
         "@type": "node"
       }
     },
@@ -78028,6 +77967,7 @@
         "amenity": "clinic",
         "check_date": "2026-12-14",
         "email": "healthshop@nottshc.nhs.uk",
+        "fhrs:id": "1735366",
         "healthcare": "clinic",
         "healthcare:speciality": "sexual_health;needle_exchange;emergency;emergency_contraception;lgbt",
         "lgbtq": "welcome",
@@ -95848,6 +95788,25 @@
         "payment:contactless": "yes",
         "shop": "erotic",
         "@id": "node/14483587248",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8423007,
+          -31.9390929
+        ]
+      },
+      "properties": {
+        "amenity": "community_centre",
+        "community_centre:for": "lgbtq",
+        "lgbtq": "primary",
+        "name": "Freedom Centre",
+        "website": "https://freedom.org.au/",
+        "@id": "node/14492095468",
         "@type": "node"
       }
     },
@@ -123938,6 +123897,55 @@
         "coordinates": [
           [
             [
+              -0.186777,
+              51.0958545
+            ],
+            [
+              -0.1865879,
+              51.0958638
+            ],
+            [
+              -0.1865924,
+              51.0959004
+            ],
+            [
+              -0.1865955,
+              51.0959249
+            ],
+            [
+              -0.1867846,
+              51.0959157
+            ],
+            [
+              -0.186777,
+              51.0958545
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:city": "Crawley",
+        "addr:housename": "Hut 31",
+        "addr:postcode": "RH10 5PH",
+        "addr:street": "Tilgate Drive",
+        "amenity": "community_centre",
+        "building": "yes",
+        "building:levels": "1",
+        "community_centre:for": "lgbtq",
+        "lgbtq": "primary",
+        "name": "The Pod",
+        "website": "https://www.crawleylgbt.com/the-pod",
+        "@id": "way/362618885",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               120.5938391,
               16.3834288
             ],
@@ -147635,12 +147643,12 @@
               -12.9735424
             ],
             [
-              -38.5079788,
-              -12.9735048
+              -38.5079422,
+              -12.9735092
             ],
             [
-              -38.5078909,
-              -12.9734017
+              -38.5078671,
+              -12.9734191
             ],
             [
               -38.5078243,
