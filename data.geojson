@@ -5490,6 +5490,7 @@
         "outdoor_seating": "yes",
         "ref:vatin": "ATU75484548",
         "start_date": "1897-01-01",
+        "website:menu": "https://cafe-savoy.at/speisen-und-getraenke/",
         "wheelchair": "no",
         "wikidata": "Q63095123",
         "wikipedia": "de:Café Savoy",
@@ -5928,8 +5929,8 @@
         "addr:state": "DC",
         "addr:street": "8th Street Southeast",
         "alcohol": "yes",
-        "amenity": "cafe",
         "dataset": "ABRA locations",
+        "disused:amenity": "cafe",
         "lgbtq": "primary",
         "name": "As You Are",
         "phone": "+1 202-506-1440",
@@ -34571,6 +34572,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.3434022,
+          48.2068908
+        ]
+      },
+      "properties": {
+        "addr:city": "Wien",
+        "addr:country": "AT",
+        "addr:housenumber": "92",
+        "addr:postcode": "1070",
+        "addr:street": "Schottenfeldgasse",
+        "amenity": "cafe",
+        "email": "g.absenger@augenblick-1070.at",
+        "indoor_seating": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "lgbtq": "welcome",
+        "name": "Augenblick",
+        "opening_hours": "Mo-Sa 15:00-01:00, PH 15:00-01:00",
+        "outdoor_seating": "parklet",
+        "phone": "+43 664 1162338",
+        "smoking": "no",
+        "website": "https://www.augenblick-1070.at/",
+        "@id": "node/4909372462",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.9903061,
           40.7612958
         ]
@@ -57656,6 +57688,7 @@
         "shop": "interior_decoration",
         "source:lgbtq": "https://www.rainbow-aachen.de/diva/auslagestellen/",
         "website": "https://www.caros-laedchen.de/",
+        "wheelchair": "no",
         "@id": "node/9575049991",
         "@type": "node"
       }
@@ -70301,6 +70334,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.334833,
+          48.880203
+        ]
+      },
+      "properties": {
+        "amenity": "bar",
+        "check_date": "2026-12-17",
+        "contact:city": "Paris 9eme Arrondissement",
+        "contact:housenumber": "46",
+        "contact:instagram": "lesubterfugebar",
+        "contact:phone": "+33 9 88 32 07 12",
+        "contact:postcode": "75009",
+        "contact:street": "Rue Jean-Baptiste Pigalle",
+        "lgbtq": "primary",
+        "name": "Le Subterfuge",
+        "opening_hours": "Tu 19:00-23:59; We 18:00-23:59; Th 19:00-23:59; Fr-Sa 00:00-02:00, 19:00-23:59; Su 00:00-02:00",
+        "@id": "node/11681020071",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           98.300047,
           7.8956437
         ]
@@ -72877,7 +72935,7 @@
         "addr:state": "WA",
         "addr:street": "Broadway",
         "amenity": "dentist",
-        "check_date": "2024-08-13",
+        "check_date": "2026-12-16",
         "contact:phone": "+1-206-785-1327",
         "healthcare": "dentist",
         "lgbtq": "welcome",
@@ -90310,7 +90368,7 @@
         "addr:unit": "15A",
         "brand": "Sportsgirl",
         "brand:wikidata": "Q7579970",
-        "check_date": "2026-07-07",
+        "check_date": "2026-12-16",
         "clothes": "women",
         "lgbtq": "welcome",
         "lgbtq:signed": "yes",
