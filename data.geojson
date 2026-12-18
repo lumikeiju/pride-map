@@ -3358,7 +3358,7 @@
         "addr:street": "Pilgramgasse",
         "branch": "Pilgramgasse",
         "brand": "Felzl",
-        "check_date": "2026-05-26",
+        "check_date": "2026-12-17",
         "contact:facebook": "FelzlDerBaecker",
         "contact:instagram": "felzl",
         "email": "office@felzl.at",
@@ -3370,7 +3370,7 @@
         "lgbtq": "welcome",
         "lgbtq:signed": "yes",
         "name": "Felzl",
-        "opening_hours": "Mo-Fr 06:45-18:30; Sa 07:00-14:00; Su,PH 07:30-12:30; Jan 01,Aug 15,Dec 25 off; Dec 24,Dec 31 07:30-13:00",
+        "opening_hours": "Mo-Fr 06:45-18:30; Sa 07:00-14:00; Su,PH 07:30-12:30; Jan 01,Aug 15 off; Dec 24 06:45-13:00; Dec 25 off; Dec 26 07:30-12:30; Dec 31 06:45-13:00",
         "operator": "Felzl GmbH",
         "outdoor_seating": "no",
         "payment:cash": "yes",
@@ -3525,6 +3525,7 @@
       "properties": {
         "amenity": "cafe",
         "check_date": "2026-04-18",
+        "contact:instagram": "smart.cafe.wien",
         "fetish": "yes",
         "indoor_seating": "yes",
         "lgbtq": "welcome",
@@ -3533,6 +3534,7 @@
         "outdoor_seating": "yes",
         "smoking": "yes",
         "website": "http://www.smartcafe.at/",
+        "website:menu": "http://www.smartcafe.at/smart/speisekarte/",
         "wheelchair": "limited",
         "@id": "node/444884075",
         "@type": "node"
@@ -17113,7 +17115,7 @@
         "check_date": "2026-10-04",
         "contact:facebook": "http://www.facebook.com/cha.seattle",
         "contact:instagram": "https://www.instagram.com/chachalounge/",
-        "contact:phone": "+1-206-556-3875",
+        "contact:phone": "+1-206-322-0703",
         "level": "-1",
         "lgbtq": "welcome",
         "name": "Cha Cha Lounge",
@@ -19388,7 +19390,7 @@
         "addr:postcode": "10965",
         "addr:street": "Yorckstraße",
         "books": "erotic",
-        "check_date": "2024-11-21",
+        "check_date": "2026-12-17",
         "clothes": "yes",
         "email": "office@other-nature.de",
         "lgbtq": "primary",
@@ -20495,7 +20497,6 @@
       "properties": {
         "brand": "Specsavers",
         "brand:wikidata": "Q2000610",
-        "brand:wikipedia": "en:Specsavers",
         "check_date": "2026-01-05",
         "lgbtq": "welcome",
         "name": "Specsavers",
@@ -26449,6 +26450,30 @@
         "website": "https://www.iem.fr/fr/content/6-iem-shopping-gay-boutique-de-paris-le-marais",
         "wheelchair": "no",
         "@id": "node/3653361138",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9819517,
+          41.0365661
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "23",
+        "addr:street": "Bekar Sokağı",
+        "amenity": "nightclub",
+        "check_date": "2026-12-14",
+        "lgbtq": "primary",
+        "name": "Bigudi",
+        "name:zh": "比谷底酒吧",
+        "phone": "+90 535 509 09 22",
+        "wikidata": "Q119175581",
+        "wikipedia": "en:Bigudi Club",
+        "@id": "node/3657448724",
         "@type": "node"
       }
     },
@@ -35357,7 +35382,7 @@
         "addr:unit": "1",
         "amenity": "clinic",
         "branch": "University District Health Center",
-        "check_date": "2026-02-20",
+        "check_date": "2026-12-17",
         "healthcare": "counselling",
         "healthcare:counselling": "antenatal;sexual",
         "healthcare:speciality": "venereology;abortion;fertility",
@@ -35368,7 +35393,7 @@
         "operator": "Planned Parenthood",
         "operator:type": "ngo",
         "operator:wikidata": "Q2553262",
-        "phone": "+1 800 769 0045",
+        "phone": "+1-800-769-0045",
         "website": "https://www.plannedparenthood.org/health-center/washington/seattle/98105/university-district-health-center-2532-91810",
         "@id": "node/5062683039",
         "@type": "node"
@@ -55923,15 +55948,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.9819529,
-          41.0365684
+          28.9819648,
+          41.0365425
         ]
       },
       "properties": {
         "amenity": "bar",
         "lgbtq": "primary",
         "name": "Bigudi Club",
-        "name:en": "U2",
+        "not:name": "Lost Pub",
         "@id": "node/9280657117",
         "@type": "node"
       }
@@ -84740,6 +84765,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.1449525,
+          45.5494144
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "66",
+        "addr:postcode": "25064",
+        "addr:street": "Via Milano",
+        "amenity": "restaurant",
+        "cuisine": "italian;italian_pizza",
+        "diet:gluten_free": "only",
+        "lgbtq": "welcome",
+        "name": "Lo Scrigno di Katja",
+        "opening_hours": "Tu-We 09:00-13:00; Th-Sa 09:00-15:00, 17:00-22:00",
+        "phone": "+390302523395",
+        "website": "https://www.loscrignodikatja.it/",
+        "@id": "node/13259959402",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -120.5456941,
           46.9999561
         ]
@@ -85320,6 +85370,68 @@
         "shop": "tattoo",
         "website": "https://www.welcometoinbloom.com/",
         "@id": "node/13300079201",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3537881,
+          48.19415
+        ]
+      },
+      "properties": {
+        "addr:city": "Wien",
+        "addr:door": "4",
+        "addr:floor": "0",
+        "addr:housenumber": "1",
+        "addr:postcode": "1060",
+        "addr:street": "Esterházygasse",
+        "changing_table": "no",
+        "check_date": "2026-12-18",
+        "contact:instagram": "maca.wien",
+        "email": "hello@maca.wien",
+        "female": "yes",
+        "hairdresser": "adults",
+        "handwashing:soap": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "customers",
+        "level": "0.5",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "male": "yes",
+        "name": "Maca",
+        "nobrand": "yes",
+        "official_name": "MACA hair studio",
+        "opening_hours": "Mo,Sa-Su off; Tu-Fr 09:00-19:00",
+        "operator": "Macarena Torres",
+        "payment:cash": "no",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "+43 681 81705806",
+        "ref:vatin": "ATU78829305",
+        "reservation": "required",
+        "shop": "hairdresser",
+        "stroller": "limited",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "toilets:fee": "no",
+        "toilets:gender_segregated": "no",
+        "toilets:hands_drying": "towel",
+        "toilets:handwashing": "yes",
+        "toilets:level": "0.5",
+        "toilets:menstrual_products": "yes",
+        "toilets:paper_supplied": "yes",
+        "toilets:position": "seated",
+        "toilets:wheelchair": "no",
+        "toys_available": "books",
+        "website": "https://maca.wien/",
+        "website:reservation": "https://www.phorest.com/salon/maca",
+        "wheelchair": "no",
+        "@id": "node/13301326501",
         "@type": "node"
       }
     },
@@ -95865,6 +95977,50 @@
         "name": "Freedom Centre",
         "website": "https://freedom.org.au/",
         "@id": "node/14492095468",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6566058,
+          39.9003744
+        ]
+      },
+      "properties": {
+        "amenity": "bar",
+        "lgbtq": "primary",
+        "name": "Jubilados",
+        "@id": "node/14498802602",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1685616,
+          32.046113
+        ]
+      },
+      "properties": {
+        "addr:city": "Savannah",
+        "addr:housenumber": "4395",
+        "addr:postcode": "31405",
+        "addr:state": "GA",
+        "addr:street": "Ogeechee Road",
+        "addr:unit": "107",
+        "hairdresser": "barber",
+        "lgbtq": "welcome",
+        "name": "Savannah's Traditional Barbershop",
+        "opening_hours": "Tu-Fr 09:00-18:00; Sa 10:00-15:00",
+        "phone": "+1-912-358-0758",
+        "shop": "hairdresser",
+        "website": "http://savannahtraditionalbarbers.com/",
+        "@id": "node/14500544889",
         "@type": "node"
       }
     },
