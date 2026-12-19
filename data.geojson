@@ -3532,7 +3532,6 @@
         "name": "SMartCafé",
         "opening_hours": "Tu-Th 18:00-02:00; Fr, Sa 18:00-04:00",
         "outdoor_seating": "yes",
-        "smoking": "yes",
         "website": "http://www.smartcafe.at/",
         "website:menu": "http://www.smartcafe.at/smart/speisekarte/",
         "wheelchair": "limited",
@@ -4749,16 +4748,17 @@
         "amenity": "cafe",
         "branch": "Uptown",
         "check_date": "2026-10-25",
-        "check_date:opening_hours": "2026-10-25",
-        "check_date:smoking": "2026-10-25",
+        "check_date:opening_hours": "2026-12-18",
+        "check_date:smoking": "2026-12-18",
         "description": "Hot & ice tea; bubble tea; a few sandwiches & pastries.",
         "diet:vegan": "yes",
         "diet:vegetarian": "yes",
+        "end_date": "2026-12-31",
         "indoor_seating": "yes",
         "lgbtq": "welcome",
         "lgbtq:signed": "yes",
         "name": "Sencha Tea Bar",
-        "opening_hours": "Su-Sa 10:00-21:00",
+        "opening_hours": "closed; 2015 May 14-2026 Dec 31 Su-Sa 10:00-21:00",
         "outdoor_seating": "no",
         "panoramax": "5a8ef75d-7a43-40e4-8b70-2e9811062b16",
         "payment:credit_cards": "yes",
@@ -10435,6 +10435,7 @@
         "ref:vatin": "ATU74076545",
         "start_date": "2019-03-08",
         "website": "https://www.ropp.at/",
+        "website:menu": "https://www.ropp.at/ropp-republic-of-patta-patta/",
         "@id": "node/1439072547",
         "@type": "node"
       }
@@ -20198,6 +20199,7 @@
         "check_date:opening_hours": "2026-08-16",
         "contact:facebook": "hivevie",
         "contact:instagram": "hive_vie",
+        "cuisine": "austrian",
         "indoor_seating": "yes",
         "lgbtq": "welcome",
         "min_age": "16",
@@ -20207,6 +20209,7 @@
         "outdoor_seating": "parklet",
         "ref:vatin": "ATU75534209",
         "website": "https://the-hive.at/",
+        "website:menu": "http://www.the-hive.at/menu",
         "wheelchair": "yes",
         "@id": "node/2568290640",
         "@type": "node"
@@ -26013,6 +26016,7 @@
         "contact:mastodon": "@kaffemik@neubau.social",
         "contact:youtube": "kaffemikcoffeeroasters",
         "cuisine": "coffee_shop;pastry",
+        "delivery": "yes",
         "diet:vegan": "yes",
         "diet:vegetarian": "yes",
         "drink:espresso": "yes",
@@ -27967,6 +27971,7 @@
         "contact:instagram": "bipa",
         "contact:tiktok": "bipa",
         "contact:youtube": "BIPATV",
+        "delivery": "yes",
         "email": "shop@bipa.at",
         "level": "0",
         "lgbtq:signed": "yes",
@@ -35156,6 +35161,7 @@
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
         "smoking": "no",
+        "website": "https://www.wienerdoener.at/",
         "wheelchair": "yes",
         "@id": "node/5026653045",
         "@type": "node"
@@ -39969,6 +39975,7 @@
         "lgbtq": "primary",
         "name": "Man for Man",
         "shop": "erotic",
+        "website": "https://manforman.biz/",
         "@id": "node/6016353377",
         "@type": "node"
       }
@@ -51936,6 +51943,7 @@
         "level": "0",
         "lgbtq": "primary",
         "name": "Beratungsstelle Courage",
+        "opening_hours": "Mo-Th 09:00-15:00",
         "social_facility": "outreach",
         "social_facility:for": "lgbtq",
         "website": "https://www.courage-beratung.at",
@@ -96027,6 +96035,23 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9312406,
+          54.6041891
+        ]
+      },
+      "properties": {
+        "amenity": "bar",
+        "lgbtq": "primary",
+        "name": "The Maverick",
+        "@id": "node/14502514334",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
@@ -115183,7 +115208,7 @@
         "addr:street": "West 13th Street",
         "amenity": "community_centre",
         "building": "yes",
-        "check_date": "2024-01-11",
+        "check_date": "2026-12-18",
         "community_centre:for": "lgbtq",
         "contact:facebook": "https://www.facebook.com/lgbtcenternyc",
         "contact:instagram": "https://www.instagram.com/lgbtcenternyc/",
