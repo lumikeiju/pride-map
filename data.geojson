@@ -10422,14 +10422,15 @@
         "alt_name": "s'Powidl",
         "amenity": "restaurant",
         "capacity": "50",
-        "check_date:opening_hours": "2025-03-23",
+        "check_date:opening_hours": "2026-12-19",
         "cuisine": "tarte_flambee",
+        "diet:vegetarian": "yes",
         "email": "info@ropp.at",
         "indoor_seating": "yes",
         "level": "0",
         "lgbtq": "primary",
         "name": "ROPP",
-        "opening_hours": "We-Sa 17:00-24:00; Su 15:00-22:00",
+        "opening_hours": "We,Th 17:00-23:00; Fr,Sa 17:00-24:00; Su 17:00-22:00",
         "operator": "R.O.P.P. – Republic of Patta Patta KG",
         "outdoor_seating": "no",
         "ref:vatin": "ATU74076545",
@@ -20184,6 +20185,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.3549055,
+          47.6520035
+        ]
+      },
+      "properties": {
+        "addr:city": "Seattle",
+        "addr:housenumber": "315",
+        "addr:postcode": "98103",
+        "addr:street": "North 36th Street",
+        "addr:unit": "2b",
+        "leisure": "amusement_arcade",
+        "lgbtq": "welcome",
+        "min_age": "21",
+        "name": "Add-a-Ball",
+        "opening_hours": "Mo-Su 16:00-02:00",
+        "outdoor_seating": "yes",
+        "website": "https://add-a-ball.com/home/",
+        "@id": "node/2565919678",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.3553169,
           48.1965154
         ]
@@ -26389,6 +26416,7 @@
         "air_conditioning": "yes",
         "amenity": "cafe",
         "bar": "yes",
+        "changing_table": "no",
         "check_date": "2026-06-07",
         "check_date:opening_hours": "2026-06-07",
         "contact:facebook": "caffettocafe",
@@ -26404,7 +26432,7 @@
         "lgbtq": "welcome",
         "name": "Caffetto",
         "opening_hours": "Mo-Su 07:00-00:00",
-        "outdoor_seating": "yes",
+        "outdoor_seating": "sidewalk",
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
         "smoking": "outside",
@@ -36605,6 +36633,7 @@
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
         "phone": "+1-612-823-3487",
+        "pinball": "yes",
         "website": "http://updownmpls.com",
         "@id": "node/5292660098",
         "@type": "node"
@@ -49379,19 +49408,26 @@
         "addr:housenumber": "161",
         "addr:postcode": "52064",
         "addr:street": "Jakobstraße",
+        "air_conditioning": "no",
         "alt_name": "Queeres Zentrum Rainbow",
         "amenity": "community_centre",
+        "changing_table": "no",
+        "check_date:internet_access": "2026-12-19",
+        "check_date:opening_hours": "2026-12-19",
         "community_centre": "club_home",
         "community_centre:for": "lgbtq",
         "email": "info@rainbow-aachen.de",
         "entrance": "yes",
         "fax": "+49 241 34638",
+        "internet_access": "wlan",
         "lgbtq": "primary",
         "name": "Rainbow Aachen",
+        "opening_hours:signed": "no",
         "operator": "Rainbow e.V.",
         "phone": "+49 241 4019700",
         "source:lgbtq": "https://www.rainbow-aachen.de/diva/auslagestellen/",
         "website": "https://www.rainbow-aachen.de/",
+        "wheelchair": "no",
         "@id": "node/7702574719",
         "@type": "node"
       }
@@ -55898,6 +55934,39 @@
         "opening_hours:signed": "no",
         "website": "https://www.centralmtvernon.com/",
         "@id": "node/9260822778",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.9716927,
+          41.4495513
+        ]
+      },
+      "properties": {
+        "addr:city": "Sant Andreu de la Barca",
+        "addr:housenumber": "3",
+        "addr:postcode": "08740",
+        "addr:street": "Via de l'Esport",
+        "check_date": "2024-05-17",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "lgbtq:signed:outside": "local_government_lgbtq_friendly_initative",
+        "name": "Master 8 Bites",
+        "name:2022-2024": "Master 8 Bites",
+        "name:2025": "FitnessField",
+        "name:2026": "Master 8 Bites",
+        "opening_hours": "Mo-Sa 10:00-14:00,17:00-20:30",
+        "phone": "+34 645 103 636",
+        "shop": "collector",
+        "shop:2022-2024": "collector",
+        "shop:2025-2026": "nutrition_supplements",
+        "shop:2026": "collector",
+        "sport:-2026": "fitness",
+        "@id": "node/9261936360",
         "@type": "node"
       }
     },
@@ -91967,7 +92036,7 @@
         "brewery": "Kozel;Corona;Blue Moon;Sněžka;Birell",
         "catering": "yes",
         "check_date": "2026-11-11",
-        "contact:facebook": "https://www.facebook.com/lostandfoundcz/",
+        "contact:facebook": "https://www.facebook.com/lostfoundcz/",
         "contact:instagram": "https://www.instagram.com/lostfoundcz/",
         "contact:telegram": "https://t.me/LostFoundCZ",
         "contact:tiktok": "https://www.tiktok.com/@lostfoundcz",
