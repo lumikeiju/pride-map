@@ -2062,6 +2062,7 @@
         "toilets:unisex": "yes",
         "wheelchair": "limited",
         "wheelchair:description": "An der Kasse jemanden um Hilfe holen (lassen). Dann wird Seiteneingang aufgemacht.",
+        "wikidata": "Q27973374",
         "@id": "node/350460874",
         "@type": "node"
       }
@@ -8043,7 +8044,7 @@
         "addr:state": "CA",
         "addr:street": "Santa Monica Blvd.",
         "amenity": "nightclub",
-        "contact:facebook": "https://www.facebook.com/MickysWestHollywood",
+        "contact:facebook": "seanawhitcomb@gmail.com",
         "contact:instagram": "https://www.instagram.com/mickysweho/",
         "contact:twitter": "https://twitter.com/MickysWeho",
         "lgbtq": "primary",
@@ -41517,15 +41518,24 @@
         "addr:street": "Keskuskatu",
         "air_conditioning": "yes",
         "amenity": "nightclub",
-        "check_date": "2023-09-23",
+        "check_date": "2026-12-20",
+        "check_date:opening_hours": "2026-12-20",
+        "contact:facebook": "herccu",
+        "contact:instagram": "herculeshelsinki",
+        "email": "herccu@gmail.com",
         "fee": "yes",
         "level": "2",
         "lgbtq": "primary",
+        "lgbtq:signed": "yes",
         "name": "Hercules",
+        "opening_hours": "We-Th 21:00-04:30; Fr-Sa 16:00-04:30",
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
+        "phone": "+358451144805",
         "smoking": "separated",
         "source": "survey",
+        "toilets": "yes",
+        "website": "https://www.hercules.fi/",
         "@id": "node/6266679085",
         "@type": "node"
       }
@@ -67535,6 +67545,71 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -93.2883398,
+          44.9557011
+        ]
+      },
+      "properties": {
+        "addr:city": "Minneapolis",
+        "addr:housenumber": "2558",
+        "addr:postcode": "55405",
+        "addr:state": "MN",
+        "addr:street": "Lyndale Avenue South",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "bar": "yes",
+        "cafe": "yes",
+        "changing_table": "yes",
+        "changing_table:location": "female_toilet;male_toilet;wheelchair_toilet",
+        "check_date": "2026-08-02",
+        "check_date:opening_hours": "2026-08-02",
+        "check_date:smoking": "2026-06-24",
+        "cuisine": "coffee_shop;pasta;soup;burger;american;brunch",
+        "description": "A 100% plant based cafe & bar",
+        "diet:gluten_free": "yes",
+        "diet:lactose_free": "only",
+        "diet:vegan": "only",
+        "diet:vegetarian": "only",
+        "handwashing:soap": "yes",
+        "image:menu": "f3af31c5-295f-491e-b00f-3bca5217df06",
+        "image:menu:0": "e3223c47-af1a-4557-970b-5240e7ae8a50",
+        "image:menu:1": "1b57d6a4-0e75-4fe8-a695-b23f6a40ddad",
+        "image:menu:2": "250ca9eb-5abf-4575-90dd-8085d7e92ac0",
+        "image:menu:3": "66d23c4a-1dd1-4008-bca6-2c101842eac0",
+        "indoor_seating": "yes",
+        "level": "0",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "Dreamstate Cafe",
+        "opening_hours": "Mo-Fr 11:00-22:00; Sa-Su 09:00-22:00",
+        "outdoor_seating": "patio",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "+1 612-466-2227",
+        "smoking": "no",
+        "toilets": "yes",
+        "toilets:access": "yes",
+        "toilets:disposal": "flush",
+        "toilets:fee": "no",
+        "toilets:gender_segregated": "no",
+        "toilets:hands_drying": "paper_towel",
+        "toilets:handwashing": "yes",
+        "toilets:panoramax": "dedfb840-8362-4ba2-ad78-a2fe0baf944e",
+        "toilets:paper_supplied": "yes",
+        "toilets:position": "seated",
+        "toilets:supervised": "no",
+        "toilets:wash": "no",
+        "website": "https://www.dreamstatecafe.com",
+        "wheelchair": "yes",
+        "@id": "node/11179139537",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.2775907,
           43.6982022
         ]
@@ -70222,6 +70297,38 @@
         "website": "https://www.theprojectpt.com/",
         "wheelchair": "no",
         "@id": "node/11629661107",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3271459,
+          52.5046092
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "14/564",
+        "addr:postcode": "10623",
+        "addr:street": "Fasanenstraße",
+        "amenity": "bar",
+        "capacity": "200",
+        "check_date": "2026-12-20",
+        "contact:instagram": "https://www.instagram.com/chezpansy",
+        "description": "Kabarett · Restaurant · Cocktailbar",
+        "indoor_seating": "yes",
+        "level": "0",
+        "lgbtq": "primary",
+        "name": "Chez Pansy",
+        "smoking": "no",
+        "start_date": "2026-12-26",
+        "toilets": "yes",
+        "toilets:wheelchair": "yes",
+        "website": "https://chezpansy.com/",
+        "wheelchair": "yes",
+        "@id": "node/11630781116",
         "@type": "node"
       }
     },
@@ -85606,6 +85713,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.6954182,
+          34.4165619
+        ]
+      },
+      "properties": {
+        "addr:city": "Santa Barbara",
+        "addr:housenumber": "435",
+        "addr:postcode": "93101",
+        "addr:state": "CA",
+        "addr:street": "State Street",
+        "amenity": "bar",
+        "check_date": "2026-12-20",
+        "level": "0",
+        "lgbtq": "primary",
+        "name": "Prism Lounge",
+        "was:name": "Whiskey Richards",
+        "website": "https://www.prismlounge.com/",
+        "@id": "node/13333090439",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.2481163,
           41.2827771
         ]
@@ -93424,6 +93557,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.4657924,
+          52.5019627
+        ]
+      },
+      "properties": {
+        "addr:city": "Berlin",
+        "addr:housenumber": "24c",
+        "addr:postcode": "10245",
+        "addr:street": "Markgrafendamm",
+        "description": "LGBTQ+-freundlicher Saunagarten",
+        "leisure": "sauna",
+        "lgbtq": "welcome",
+        "name": "Calma Saunagarten",
+        "opening_date": "2026-10-17",
+        "opening_hours": "2026 Oct 17-18 16:00-24:00; 2026 Oct 19+ Mo,Tu,Th,Fr,Su 18:00-24:00",
+        "website": "https://calma-saunagarten.de",
+        "@id": "node/14225352886",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -76.6191782,
           39.3016624
         ]
@@ -96115,6 +96273,27 @@
         "lgbtq": "primary",
         "name": "The Maverick",
         "@id": "node/14502514334",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7118397,
+          51.9972451
+        ]
+      },
+      "properties": {
+        "addr:city": "Milton Keynes",
+        "addr:housenumber": "2",
+        "addr:postcode": "MK2 2BS",
+        "addr:street": "V4 Watling Street",
+        "amenity": "nightclub",
+        "lgbtq": "primary",
+        "name": "Pink Punters",
+        "@id": "node/14505903984",
         "@type": "node"
       }
     },
