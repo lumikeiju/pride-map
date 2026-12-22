@@ -16734,7 +16734,7 @@
         "addr:state": "WA",
         "addr:street": "11th Avenue",
         "amenity": "nightclub",
-        "check_date": "2024-10-15",
+        "check_date": "2026-12-21",
         "lgbtq": "primary",
         "lgbtq:signed": "yes",
         "name": "queer/bar",
@@ -25568,35 +25568,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -93.2955343,
-          44.9482305
-        ]
-      },
-      "properties": {
-        "addr:city": "Minneapolis",
-        "addr:housenumber": "1221",
-        "addr:postcode": "55408",
-        "addr:state": "MN",
-        "addr:street": "West Lake Street",
-        "addr:unit": "108",
-        "female": "yes",
-        "lgbtq": "welcome",
-        "male": "yes",
-        "name": "Fox Den Salon",
-        "opening_hours": "Mo-Su 08:00-18:00",
-        "payment:credit_cards": "yes",
-        "payment:debit_cards": "yes",
-        "phone": "+1-612-872-4556",
-        "shop": "hairdresser",
-        "@id": "node/3458745643",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.94027,
           50.9346857
         ]
@@ -33984,29 +33955,29 @@
         "addr:postcode": "1070",
         "addr:street": "Siebensterngasse",
         "amenity": "cafe",
-        "check_date": "2025-11-30",
-        "contact:email": "kaffeebar@jhornig.at",
-        "contact:phone": "+43 1 5222251",
-        "contact:website": "https://www.jhornig.com/stories/j-hornig-kaffeebar/",
+        "check_date": "2026-12-21",
+        "cuisine": "coffee_shop",
         "diet:vegan": "yes",
         "diet:vegetarian": "yes",
+        "email": "kaffeebar@jhornig.at",
         "indoor_seating": "yes",
         "level": "0",
         "lgbtq": "welcome",
         "lgbtq:signed": "yes",
-        "name": "J. Hornig Kaffeebar",
-        "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-19:00; Su 10:00-18:00",
+        "name": "J. Hornig",
+        "official_name": "J. Hornig Kaffeebar",
+        "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-19:00; Su,PH 09:00-18:00; Jan 01,Dec 24-27,Dec 31 off",
         "operator": "J. Hornig GmbH",
-        "outdoor_seating": "yes",
-        "payment:cards": "yes",
+        "outdoor_seating": "sidewalk",
         "payment:cash": "yes",
         "payment:contactless": "yes",
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
-        "smoking": "no",
+        "phone": "+43 1 5222251",
         "takeaway": "yes",
         "toilets": "yes",
         "toilets:wheelchair": "no",
+        "website": "https://www.jhornig.com/de-int/pages/die-j-hornig-kaffeebar",
         "wheelchair": "yes",
         "@id": "node/4807769232",
         "@type": "node"
@@ -116998,80 +116969,96 @@
         "coordinates": [
           [
             [
-              -80.1294952,
-              25.7921068
+              -80.1294944,
+              25.7921076
             ],
             [
-              -80.1295007,
-              25.7921066
+              -80.1294998,
+              25.7921074
             ],
             [
-              -80.129501,
-              25.7921161
+              -80.1295001,
+              25.7921153
             ],
             [
-              -80.1294955,
-              25.7921163
+              -80.1294945,
+              25.7921154
             ],
             [
-              -80.129496,
-              25.7921312
+              -80.1294949,
+              25.7921303
             ],
             [
-              -80.1294849,
-              25.7921314
+              -80.1294839,
+              25.7921305
             ],
             [
-              -80.1294859,
-              25.7921636
+              -80.1294848,
+              25.7921627
             ],
             [
-              -80.1294717,
-              25.792164
+              -80.1294705,
+              25.792163
             ],
             [
-              -80.129474,
-              25.7922381
+              -80.1294726,
+              25.7922369
             ],
             [
-              -80.1288573,
-              25.7922535
+              -80.1291236,
+              25.7922448
             ],
             [
-              -80.1288499,
-              25.7920164
+              -80.1289703,
+              25.7922467
             ],
             [
-              -80.1288932,
-              25.7920154
+              -80.1289649,
+              25.7920272
             ],
             [
-              -80.1288928,
-              25.7920041
+              -80.129072,
+              25.792025
             ],
             [
-              -80.1294663,
-              25.7919897
+              -80.1290713,
+              25.791997
             ],
             [
-              -80.1294686,
-              25.7920641
+              -80.1292931,
+              25.7919939
+            ],
+            [
+              -80.1293391,
+              25.7919926
+            ],
+            [
+              -80.1293928,
+              25.7919927
+            ],
+            [
+              -80.1294652,
+              25.7919908
+            ],
+            [
+              -80.1294677,
+              25.792065
+            ],
+            [
+              -80.1294819,
+              25.7920646
             ],
             [
               -80.1294828,
-              25.7920638
+              25.7920914
             ],
             [
-              -80.1294836,
-              25.7920906
+              -80.1294939,
+              25.7920911
             ],
             [
-              -80.1294947,
-              25.7920903
-            ],
-            [
-              -80.1294952,
-              25.7921068
+              -80.1294944,
+              25.7921076
             ]
           ]
         ]
@@ -117089,7 +117076,7 @@
         "beach_access": "yes",
         "building": "construction",
         "building:architecture": "art_deco",
-        "building:levels": "50",
+        "building:levels": "14",
         "construction": "hotel",
         "image": "https://commons.wikimedia.org/wiki/File:Delano_National_MiamiBeach.JPG",
         "internet_access": "wlan",
@@ -127482,6 +127469,10 @@
             [
               -118.3831961,
               34.0857171
+            ],
+            [
+              -118.3832237,
+              34.0856984
             ],
             [
               -118.3832494,
