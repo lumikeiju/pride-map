@@ -44137,7 +44137,7 @@
       },
       "properties": {
         "addr:city": "Benidorm",
-        "addr:street": "Plaça de la Constitució - Plaza de la Constitución",
+        "addr:street": "Plaça de la Constitució",
         "amenity": "bar",
         "lgbtq": "primary",
         "name": "Bar 69 Benidorm",
@@ -44156,7 +44156,7 @@
         ]
       },
       "properties": {
-        "addr:street": "Plaça de la Constitució - Plaza de la Constitución",
+        "addr:street": "Plaça de la Constitució",
         "lgbtq": "welcome",
         "name": "Hotel Queens",
         "stars": "2",
@@ -61010,6 +61010,7 @@
         ]
       },
       "properties": {
+        "access": "customers",
         "check_date": "2024-09-11",
         "contact:city": "Nantes",
         "contact:housenumber": "4 bis",
@@ -70769,7 +70770,7 @@
         "alt_name": "devhack",
         "check_date": "2026-12-22",
         "email": "hello-25@devhack.net",
-        "fax": "+1 (844) 338-4225",
+        "fax": "+1-844-338-4225",
         "fee": "no",
         "image": "https://devhack.net/pictures/focus_foundry.jpg",
         "internet_access": "yes",
@@ -70782,7 +70783,7 @@
         "name": "/dev/hack",
         "name:etymology:wikidata": "Q28015896",
         "opening_hours": "Th 16:30-21:30",
-        "phone": "+1 (833) 338-4225",
+        "phone": "+1-833-338-4225",
         "url:spaceapi": "https://devhack.net/spaceapi.json",
         "website": "https://devhack.net",
         "wheelchair": "no",
@@ -86673,6 +86674,36 @@
         "operator": "NetzAK",
         "website": "https://netz-ak.de/",
         "@id": "node/13464635910",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6430783,
+          39.3314417
+        ]
+      },
+      "properties": {
+        "addr:city": "Baltimore",
+        "addr:housenumber": "3600",
+        "addr:postcode": "21211",
+        "addr:state": "MD",
+        "addr:street": "Clipper Mill Road",
+        "addr:unit": "Suite 115",
+        "contact:facebook": "https://www.facebook.com/alliancePTbaltimore/",
+        "email": "info@allianceptbaltimore.com",
+        "fax": "+1-443-948-6153",
+        "healthcare": "physiotherapist",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "Alliance",
+        "opening_hours": "Mo 08:00-16:45; Tu 08:00-18:45; We 08:00-16:00; Th 09:00-18:45; Fr 08:30-16:45; Sa, Su off",
+        "phone": "+1-443-961-4546",
+        "website": "https://www.allianceptbaltimore.com/",
+        "@id": "node/13469079122",
         "@type": "node"
       }
     },
@@ -120627,6 +120658,74 @@
         "source": "USGS Geonames",
         "source:lgbtq": "https://www.prattlibrary.org/about-us/diversity-equity-inclusion/the-pratt-stands-with-our-community/lgbtq-pride",
         "@id": "way/336169232",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.5374767,
+              39.3484902
+            ],
+            [
+              -76.5375461,
+              39.3485055
+            ],
+            [
+              -76.5375025,
+              39.3485449
+            ],
+            [
+              -76.5374992,
+              39.3485436
+            ],
+            [
+              -76.537349,
+              39.3485078
+            ],
+            [
+              -76.5373497,
+              39.3485062
+            ],
+            [
+              -76.537293,
+              39.3484926
+            ],
+            [
+              -76.5373079,
+              39.3484482
+            ],
+            [
+              -76.5374767,
+              39.3484902
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:city": "Baltimore",
+        "addr:country": "US",
+        "addr:housenumber": "6037",
+        "addr:postcode": "21206",
+        "addr:state": "MD",
+        "addr:street": "Belair Road",
+        "amenity": "bar",
+        "building": "yes",
+        "contact:bluesky": "https://bsky.app/profile/mixersbarbaltimore.bsky.social",
+        "contact:facebook": "https://www.facebook.com/mixersbar",
+        "contact:instagram": "https://www.instagram.com/mixersbaltimore/",
+        "contact:telegram": "https://t.me/MixersBaltimoreUpdates",
+        "email": "mixersbarinfo@gmail.com",
+        "lgbtq": "primary",
+        "name": "Mixer's",
+        "opening_hours": "Mo off; Tu 17:00-24:00; We 18:00-24:00; Th 18:00-02:00; Fr 17:00-02:00; Sa 15:00-02:00; Su 15:00-24:00",
+        "phone": "+1-443-885-9799",
+        "website": "https://www.mixersbaltimore.com/",
+        "@id": "way/336169495",
         "@type": "way"
       }
     },
