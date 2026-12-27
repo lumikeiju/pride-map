@@ -4433,6 +4433,7 @@
         "name": "Bryant-Lake Bowl and Theater",
         "opening_hours": "Su-Th 09:00-24:00; Fr-Sa 09:00-01:00",
         "outdoor_seating": "parklet",
+        "panoramax": "49ff8b33-e8bf-49fa-b6fb-a38f0331f8fb",
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
         "phone": "+1 612-825-3737",
@@ -4727,6 +4728,7 @@
         "name": "SK Coffee",
         "opening_hours": "Mo-Fr 07:30-17:00; Sa 08:00-17:00; Su 08:00-16:00",
         "outdoor_seating": "yes",
+        "panoramax": "29cb5d04-b08a-407e-8b73-10ed9431df04",
         "phone": "+1 612-870-6114",
         "source": "local_knowledge",
         "website": "https://skcoffeeplease.com",
@@ -33836,6 +33838,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          144.9674866,
+          -37.8109325
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "234A",
+        "addr:postcode": "3000",
+        "addr:state": "VIC",
+        "addr:street": "Russell Street",
+        "addr:suburb": "Melbourne",
+        "amenity": "bar",
+        "food": "yes",
+        "indoor_seating": "yes",
+        "lgbtq": "welcome",
+        "name": "Heartbreaker",
+        "name:en": "Heartbreaker",
+        "opening_hours": "Su-Tu 17:00-01:00; We 17:00-03:00; Th-Sa 15:00-03:00",
+        "outdoor_seating": "no",
+        "phone": "+61 3 9041 0856",
+        "website": "https://www.heartbreakerbar.com.au/",
+        "@id": "node/4796188928",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -122.471514,
           48.731765
         ]
@@ -44739,7 +44770,7 @@
         "addr:city": "Castellón de la Plana / Castelló de la Plana",
         "addr:housenumber": "8BIS",
         "addr:postcode": "12001",
-        "addr:street": "Plaza de la Pescadería",
+        "addr:street": "Plaça de la Pescateria",
         "addr:unit": "Primer Piso",
         "amenity": "community_centre",
         "community_centre:for": "lgbtq",
@@ -46355,6 +46386,66 @@
         "website": "https://bodyhouse.fr/",
         "wheelchair": "yes",
         "@id": "node/7015021691",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2552412,
+          43.6954577
+        ]
+      },
+      "properties": {
+        "addr:city": "Nice",
+        "addr:housenumber": "18",
+        "addr:postcode": "06000",
+        "addr:street": "Rue Saint-Philippe",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "capacity": "50",
+        "check_date": "2026-12-26",
+        "contact:facebook": "https://www.facebook.com/davistorestaurantitalien",
+        "contact:instagram": "https://www.instagram.com/davistorestaurant",
+        "cuisine": "italian;pizza",
+        "delivery": "no",
+        "description:en": "Italian restaurant in Nice: authentic Piedmontese cuisine, fresh homemade pasta, pinsa romana, Italian wines, takeaway and group bookings. Reservation recommended.",
+        "description:fr": "Restaurant italien à Nice : cuisine authentique du Piémont, pâtes fraîches maison, pinsa romana, vins italiens, plats à emporter, groupes. Réservation conseillée.",
+        "diet:gluten_free": "limited",
+        "diet:vegetarian": "yes",
+        "dog": "yes",
+        "email": "davisto@orange.fr",
+        "internet_access": "yes",
+        "lgbtq": "welcome",
+        "name": "Davisto",
+        "name:en": "Davisto Italian Restaurant",
+        "name:fr": "Davisto Restaurant italien",
+        "opening_hours": "Tu,We 18:00-22:00; Th-Su 11:00-14:00,18:00-22:00",
+        "outdoor_seating": "no",
+        "payment:american_express": "yes",
+        "payment:apple_pay": "yes",
+        "payment:cards": "yes",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:google_pay": "yes",
+        "payment:maestro": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+33 4 92 10 85 70",
+        "ref:FR:NAF": "56.10A",
+        "ref:FR:SIREN": "534690300",
+        "ref:FR:SIRET": "53469030000023",
+        "reservation": "recommended",
+        "reservation:website": "https://www.davisto.net/la-carte",
+        "source": "INSEE - 2026-07",
+        "start_date": "2011-09",
+        "takeaway": "yes",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.davisto.net/",
+        "wheelchair": "yes",
+        "@id": "node/7015264836",
         "@type": "node"
       }
     },
@@ -95661,6 +95752,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.1132974,
+          56.9470303
+        ]
+      },
+      "properties": {
+        "addr:city": "Rīga",
+        "addr:country": "LV",
+        "addr:housenumber": "15",
+        "addr:postcode": "LV-1050",
+        "addr:street": "Audēju iela",
+        "amenity": "bar",
+        "contact:instagram": "https://www.instagram.com/stuora.bar/",
+        "description": "Entrance from Rīdzenes iela",
+        "lgbtq": "welcome",
+        "name": "Stuora",
+        "opening_hours": "Mo-Th,Su 18:00-01:00; Fr,Sa 18:00-02:00",
+        "phone": "+371 29 270 207",
+        "ref:LV:addr": "101857238",
+        "website": "https://stuora.lv/",
+        "@id": "node/14380003801",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -104.9889176,
           39.7047296
         ]
@@ -96298,6 +96417,32 @@
         "lgbtq": "primary",
         "name": "Pink Punters",
         "@id": "node/14505903984",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5612853,
+          13.7853289
+        ]
+      },
+      "properties": {
+        "addr:district": "Din Daeng",
+        "addr:housenumber": "30",
+        "addr:place": "สุพรรณิการ",
+        "addr:postcode": "10400",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยวิภาวดีรังสิต 8",
+        "addr:subdistrict": "Ratchadaphisek",
+        "amenity": "nightclub",
+        "lgbtq": "primary",
+        "name": "Leshi Bar",
+        "opening_hours": "Su-We 21:00-2:00; Th-Sa 21:00-3:00",
+        "phone": "+66633388820",
+        "@id": "node/14522957161",
         "@type": "node"
       }
     },
@@ -100518,6 +100663,7 @@
         ]
       },
       "properties": {
+        "access": "customers",
         "bar": "yes",
         "building": "yes",
         "check_date": "2026-08-15",
@@ -100671,6 +100817,74 @@
         "phone": "+1-309-966-2444",
         "smoking": "outside",
         "@id": "way/65811172",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.0241141,
+              38.9174509
+            ],
+            [
+              -77.0242305,
+              38.9174501
+            ],
+            [
+              -77.024284,
+              38.917449
+            ],
+            [
+              -77.0242841,
+              38.917465
+            ],
+            [
+              -77.0243161,
+              38.9174648
+            ],
+            [
+              -77.0243167,
+              38.9174843
+            ],
+            [
+              -77.0242307,
+              38.9174847
+            ],
+            [
+              -77.0242307,
+              38.9174937
+            ],
+            [
+              -77.0241142,
+              38.9174938
+            ],
+            [
+              -77.0241141,
+              38.9174509
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "2014",
+        "addr:state": "DC",
+        "addr:street": "9th Street Northwest",
+        "amenity": "bar",
+        "building": "house",
+        "dataset": "buildings",
+        "dcgis:captureyear": "20050405",
+        "dcgis:gis_id": "99236",
+        "dcgis:lot": "0078",
+        "dcgis:square": "0360",
+        "lgbtq": "primary",
+        "name": "Violet Cocktail & Lounge",
+        "source": "dcgis",
+        "website": "https://www.violetbardc.com/",
+        "@id": "way/67133627",
         "@type": "way"
       }
     },
@@ -103828,55 +104042,6 @@
         "phone": "+1-480-462-1836",
         "website": "https://azwbeer.com/",
         "@id": "way/109825456",
-        "@type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              10.737768,
-              59.915409
-            ],
-            [
-              10.7377806,
-              59.9154201
-            ],
-            [
-              10.737886,
-              59.915513
-            ],
-            [
-              10.738106,
-              59.915449
-            ],
-            [
-              10.738099,
-              59.915443
-            ],
-            [
-              10.7379877,
-              59.9153459
-            ],
-            [
-              10.737768,
-              59.915409
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "amenity": "nightclub",
-        "building:part": "yes",
-        "check_date": "2023-05-28",
-        "lgbtq": "primary",
-        "min_age": "21",
-        "opening_hours:covid19": "closed",
-        "smoking": "no",
-        "@id": "way/111845747",
         "@type": "way"
       }
     },
@@ -114513,7 +114678,7 @@
         "lgbtq": "primary",
         "min_age": "20",
         "name": "CHEVAL Osaka",
-        "opening_hours": "Tu-Su 21:00-4:00",
+        "opening_hours": "Tu-Su 21:00-28:00",
         "operator": "Crazyland",
         "smoking": "separated",
         "source": "GSI/KIBAN 2500;NARO",
@@ -137952,7 +138117,7 @@
         "lgbtq": "primary",
         "min_age": "18",
         "name": "The Scene",
-        "opening_hours": "Mo-Su 21:00-5:00",
+        "opening_hours": "Mo-Su 21:00-05:00",
         "operator": "The Scene",
         "payment:card": "yes",
         "payment:cash": "yes",
