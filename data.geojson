@@ -10461,6 +10461,7 @@
         "lgbtq": "primary",
         "name": "Sling",
         "outdoor_seating": "no",
+        "website": "https://www.sling.at/",
         "@id": "node/1439072553",
         "@type": "node"
       }
@@ -17692,10 +17693,12 @@
         ]
       },
       "properties": {
-        "check_date": "2024-01-29",
+        "check_date": "2026-12-28",
+        "check_date:opening_hours": "2026-12-28",
         "level": "0",
         "lgbtq": "welcome",
         "name": "Bike House",
+        "opening_hours": "Mo-Fr 08:30-17:30; Sa,Su 10:00-16:00",
         "shop": "bicycle",
         "wheelchair": "yes",
         "@id": "node/2249078399",
@@ -18681,6 +18684,7 @@
         "smoking": "isolated",
         "smoking:note": "No smoking indoors or on the street. Smoking area in back yard",
         "smoking:outside": "yes",
+        "website": "https://slmoslo.no/",
         "@id": "node/2408917756",
         "@type": "node"
       }
@@ -88867,6 +88871,35 @@
         "shop": "books",
         "website": "https://www.gladday.ca/",
         "@id": "node/13667895820",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3757168,
+          43.6525911
+        ]
+      },
+      "properties": {
+        "addr:city": "Toronto",
+        "addr:housenumber": "70",
+        "addr:postcode": "M5C 1N8",
+        "addr:province": "ON",
+        "addr:street": "Richmond Street East",
+        "addr:unit": "Suite 400",
+        "email": "info@friendsofruby.ca",
+        "healthcare": "counselling",
+        "lgbtq": "only",
+        "name": "Friends of Ruby",
+        "phone": "+1-416-359-0237",
+        "short_name": "FoR",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.friendsofruby.ca/",
+        "wheelchair": "limited",
+        "@id": "node/13668116257",
         "@type": "node"
       }
     },
