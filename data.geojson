@@ -19569,24 +19569,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.9324933,
-          52.4088454
+          16.9195516,
+          52.4091186
         ]
       },
       "properties": {
         "addr:city": "Poznań",
         "addr:city:en": "Poznan",
-        "addr:housenumber": "7a",
-        "addr:postcode": "61-768",
-        "addr:street": "Zamkowa",
-        "addr:unit": "8",
+        "addr:housenumber": "7",
+        "addr:postcode": "61-701",
+        "addr:street": "Aleksandra Fredry",
         "contact:facebook": "https://www.facebook.com/grupastonewall/",
         "email": "kontakt@grupa-stonewall.pl",
         "instagram": "https://www.instagram.com/grupastonewall/",
         "lgbtq": "only",
         "name": "Stowarzyszenie Grupa Stonewall",
         "office": "association",
-        "source:addr": "EMUiA (emuia.geoportal.gov.pl)",
         "twitter": "https://twitter.com/GrupaStonewall",
         "website": "https://grupa-stonewall.pl",
         "@id": "node/2500762632",
@@ -32694,6 +32692,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.5554666,
+          45.519041
+        ]
+      },
+      "properties": {
+        "addr:city": "Montréal",
+        "addr:housenumber": "1272",
+        "addr:postcode": "H2L 2H2",
+        "addr:province": "QC",
+        "addr:street": "Rue Sainte-Catherine Est",
+        "amenity": "bar",
+        "check_date:opening_hours": "2026-12-12",
+        "contact:instagram": "https://www.instagram.com/bar.renard",
+        "indoor_seating": "yes",
+        "lgbtq": "primary",
+        "name": "Renard",
+        "opening_hours": "Mo-We 15:00-01:00; Th-Fr 15:00-03:00; Sa 13:00-03:00; Su 13:00-01:00",
+        "opening_hours:signed": "no",
+        "outdoor_seating": "yes",
+        "toilets:wheelchair": "yes",
+        "website": "https://bar-renard.com/",
+        "wheelchair": "yes",
+        "@id": "node/4590088359",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.3478944,
           47.73135
         ]
@@ -44053,6 +44082,31 @@
         "lgbtq": "primary",
         "name": "PUB 24",
         "@id": "node/6575551138",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5547522,
+          45.520203
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "1365",
+        "addr:street": "Rue Sainte-Catherine Est",
+        "amenity": "bar",
+        "check_date": "2026-04-08",
+        "check_date:opening_hours": "2026-04-08",
+        "contact:facebook": "61572637665008",
+        "contact:instagram": "districtvideolounge",
+        "lgbtq": "primary",
+        "name": "District Video Lounge",
+        "opening_hours": "Mo-Su 15:00-03:00",
+        "website": "https://www.districtvideolounge.com/en",
+        "@id": "node/6578990185",
         "@type": "node"
       }
     },
@@ -93699,7 +93753,7 @@
         "lgbtq": "welcome",
         "name": "Calma Saunagarten",
         "opening_date": "2026-10-17",
-        "opening_hours": "2026 Oct 17-18 16:00-24:00; 2026 Oct 19+ Mo,Tu,Th,Fr,Su 18:00-24:00",
+        "opening_hours": "Mo,Tu,Th,Fr,Su 18:00-24:00",
         "website": "https://calma-saunagarten.de",
         "@id": "node/14225352886",
         "@type": "node"
@@ -96476,6 +96530,26 @@
         "opening_hours": "Su-We 21:00-2:00; Th-Sa 21:00-3:00",
         "phone": "+66633388820",
         "@id": "node/14522957161",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2824717,
+          43.7059225
+        ]
+      },
+      "properties": {
+        "amenity": "community_centre",
+        "community_centre": "social_centre",
+        "community_centre:for": "lgbtq",
+        "lgbtq": "primary",
+        "name": "La Maïoun de Cathy",
+        "source": "https://actu.fr/provence-alpes-cote-d-azur/nice_06088/a-nice-cette-rue-aura-un-nouveau-nom-voici-la-raison-de-ce-changement_61132854.html",
+        "@id": "node/14528019689",
         "@type": "node"
       }
     },
@@ -117387,6 +117461,72 @@
         "coordinates": [
           [
             [
+              15.1566192,
+              46.8260984
+            ],
+            [
+              15.1567918,
+              46.8260767
+            ],
+            [
+              15.1567797,
+              46.8260319
+            ],
+            [
+              15.156725,
+              46.8258287
+            ],
+            [
+              15.1566065,
+              46.8258436
+            ],
+            [
+              15.1566154,
+              46.8258767
+            ],
+            [
+              15.1565613,
+              46.8258835
+            ],
+            [
+              15.1566192,
+              46.8260984
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:city": "Deutschlandsberg",
+        "addr:country": "AT",
+        "addr:housenumber": "6",
+        "addr:postcode": "8530",
+        "addr:street": "Alexander Kortschak-Weg",
+        "at_bev:addr_date": "2017-04-07",
+        "building": "yes",
+        "email": "therese@absteige.eu",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "lgbtq": "primary",
+        "lgbtq:gay": "primary",
+        "name": "Absteige zur bärtigen Therese",
+        "phone": "+4369917027907",
+        "rooms": "10",
+        "toilets:disposal": "flush",
+        "toilets:menstrual_products": "yes",
+        "toilets:unisex": "yes",
+        "tourism": "hotel",
+        "website": "https://absteige.eu/",
+        "@id": "way/264573891",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               -97.563882,
               35.5081375
             ],
@@ -136984,6 +137124,52 @@
         "coordinates": [
           [
             [
+              9.1734278,
+              39.2126799
+            ],
+            [
+              9.1735058,
+              39.2125943
+            ],
+            [
+              9.1733612,
+              39.2125153
+            ],
+            [
+              9.1732833,
+              39.212601
+            ],
+            [
+              9.1734278,
+              39.2126799
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "amenity": "bar",
+        "building": "yes",
+        "check_date": "2026-12-26",
+        "dog": "leashed",
+        "level": "0",
+        "lgbtq:queer": "yes",
+        "name": "Il fico d'India",
+        "outdoor_seating": "yes",
+        "payment:cards": "yes",
+        "phone": "+393278910703",
+        "website": "https://www.facebook.com/ficodindia.poetto/",
+        "wheelchair": "yes",
+        "@id": "way/709608732",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               -72.992769,
               5.6686905
             ],
@@ -138605,6 +138791,54 @@
         "name": "Safe Place Therapy",
         "website": "https://safeplacetherapy.com.au/",
         "@id": "way/781002698",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.5439127,
+              41.0965937
+            ],
+            [
+              -81.5440254,
+              41.0964353
+            ],
+            [
+              -81.5439786,
+              41.0964142
+            ],
+            [
+              -81.5438625,
+              41.096573
+            ],
+            [
+              -81.5439127,
+              41.0965937
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:city": "Akron",
+        "addr:housenumber": "820",
+        "addr:postcode": "44303",
+        "addr:state": "OH",
+        "addr:street": "West Market Street",
+        "air_conditioning": "yes",
+        "amenity": "nightclub",
+        "building": "commercial",
+        "instagram": "http://instagram.com/squarenightclub",
+        "lgbtq": "primary",
+        "min_age": "21",
+        "name": "Square Nightclub",
+        "smoking": "outside",
+        "website": "https://www.squarenight.club/",
+        "@id": "way/781434236",
         "@type": "way"
       }
     },
