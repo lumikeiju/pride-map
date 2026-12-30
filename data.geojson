@@ -4647,16 +4647,19 @@
         "addr:street": "North Fort Street",
         "amenity": "pub",
         "check_date": "2026-02-20",
+        "delivery": "no",
         "lgbtq": "welcome",
         "name": "Dreadnought",
-        "opening_hours": "Mo-Th 16:00-24:00; Fr-Sa 14:00-01:00; Su 14:00-22:00",
+        "opening_hours": "Mo 16:00-22:00; Tu-Th 16:00-24:00; Fr,Sa 14:00-01:00; Su 14:00-22:00",
         "outdoor_seating": "yes",
         "payment:cash": "yes",
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
+        "phone": "+44 7876 351535",
         "real_ale": "yes",
         "source": "survey",
-        "website": "http://dreadnoughtleith.com/",
+        "takeaway": "no",
+        "website": "https://dreadnoughtpub.com/",
         "wheelchair": "no",
         "@id": "node/570313191",
         "@type": "node"
@@ -11247,6 +11250,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.5790436,
+          45.516569
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "3956",
+        "addr:street": "Saint-Laurent",
+        "amenity": "pub",
+        "contact:instagram": "https://www.instagram.com/champs_montreal",
+        "lgbtq": "primary",
+        "name": "Champs Sports Bar",
+        "opening_hours": "Mo-Su 17:00-03:00",
+        "website": "https://champsmontreal.com",
+        "wheelchair": "no",
+        "@id": "node/1546645597",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.6386827,
           51.9446182
         ]
@@ -11389,6 +11415,31 @@
         "opening_hours": "Mo-Su 21:00-02:00",
         "phone": "+1-713-524-3359",
         "@id": "node/1567465970",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5789455,
+          45.5166126
+        ]
+      },
+      "properties": {
+        "addr:city": "Montréal",
+        "addr:housenumber": "3958",
+        "addr:postcode": "H2W 1Y8",
+        "addr:province": "Québec",
+        "addr:street": "Boulevard Saint-Laurent",
+        "amenity": "bar",
+        "contact:instagram": "https://www.instagram.com/leclubdds",
+        "lgbtq": "primary",
+        "min_age": "18",
+        "name": "Le Club DDs",
+        "wheelchair": "no",
+        "@id": "node/1573455218",
         "@type": "node"
       }
     },
@@ -18408,6 +18459,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.333591,
+          47.5745904
+        ]
+      },
+      "properties": {
+        "addr:city": "Seattle",
+        "addr:housenumber": "110",
+        "addr:postcode": "98134",
+        "addr:state": "WA",
+        "addr:street": "South Horton Street",
+        "alt_name": "Factory Eleven",
+        "amenity": "nightclub",
+        "capacity:persons": "500",
+        "check_date": "2026-12-29",
+        "contact:email": "info@factoryxi.club",
+        "lgbtq": "welcome",
+        "lgbtq_owned": "yes",
+        "min_age": "21",
+        "name": "Factory Vi",
+        "operator": "Outland Club LLC",
+        "source": "King County GIS;data.seattle.gov",
+        "start_date": "2027-01-23",
+        "website": "https://factoryxi.club/",
+        "@id": "node/2350316299",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -122.3255672,
           47.579594
         ]
@@ -20021,8 +20104,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.1065367,
-          55.8753558
+          -3.1065811,
+          55.8754102
         ]
       },
       "properties": {
@@ -32080,6 +32163,31 @@
         "shop_1": "leather",
         "website": "https://parus-leder.de/de/",
         "@id": "node/4471459319",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5554026,
+          45.5191148
+        ]
+      },
+      "properties": {
+        "addr:city": "Montréal",
+        "addr:street": "Sainte-Catherine E.",
+        "amenity": "bar",
+        "check_date:opening_hours": "2026-12-12",
+        "contact:instagram": "https://www.instagram.com/motel_motel_",
+        "lgbtq": "primary",
+        "name": "Motel Motel",
+        "opening_hours": "Th-Sa 22:00-03:00",
+        "opening_hours:signed": "no",
+        "takeaway": "no",
+        "wheelchair": "no",
+        "@id": "node/4483230276",
         "@type": "node"
       }
     },
@@ -66478,6 +66586,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.555395,
+          45.5195
+        ]
+      },
+      "properties": {
+        "amenity": "pub",
+        "check_date:opening_hours": "2026-12-12",
+        "contact:instagram": "https://www.instagram.com/leweisermtl",
+        "lgbtq": "primary",
+        "name": "Le Weiser",
+        "opening_hours": "Mo-Su 13:00-03:00",
+        "opening_hours:signed": "no",
+        "website": "https://leweiser.com",
+        "@id": "node/11060836748",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -93.2775765,
           44.9699995
         ]
@@ -72218,7 +72348,7 @@
         "opening_hours": "Mo-Su 10:00-22:00",
         "phone": "+1-559-981-2131",
         "takeaway": "yes",
-        "website": "https://www.nickthegreek.com/",
+        "website": "https://www.nickthegreek.com/fresno/",
         "website:menu": "http://www.nickthegreek.com/menu",
         "@id": "node/11868156396",
         "@type": "node"
@@ -96556,6 +96686,24 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3301653,
+          50.3501141
+        ]
+      },
+      "properties": {
+        "amenity": "events_venue",
+        "lgbtq": "welcome",
+        "name": "Sala Bankietowa ,,Srebrna\"",
+        "website": "https://srebrna.slask.pl/",
+        "@id": "node/14532358828",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
@@ -104488,6 +104636,75 @@
         "source:lgbtq": "https://www.rainbow-aachen.de/diva/auslagestellen/",
         "website": "https://www.durstloescher-aachen.de/unser-getraenkeabholmarkt",
         "@id": "way/115570870",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.3530474,
+              47.651606
+            ],
+            [
+              -122.3529633,
+              47.6517751
+            ],
+            [
+              -122.3530339,
+              47.651791
+            ],
+            [
+              -122.3531128,
+              47.6518088
+            ],
+            [
+              -122.3531327,
+              47.6517688
+            ],
+            [
+              -122.3531885,
+              47.6516565
+            ],
+            [
+              -122.3531273,
+              47.6516427
+            ],
+            [
+              -122.3531356,
+              47.6516258
+            ],
+            [
+              -122.3530474,
+              47.651606
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:city": "Seattle",
+        "addr:housenumber": "459",
+        "addr:postcode": "98103",
+        "addr:street": "North 36th Street",
+        "amenity": "cafe",
+        "building": "house",
+        "check_date": "2024-11-24",
+        "cuisine": "coffee_shop",
+        "indoor_seating": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "lgbtq": "welcome",
+        "name": "Fremont Coffee Company",
+        "opening_hours": "Mo-Fr 06:00-20:00; Sa-Su 07:00-20:00",
+        "outdoor_seating": "yes",
+        "source": "King County GIS",
+        "toilets": "yes",
+        "toilets:unisex": "yes",
+        "website": "http://www.fremontcoffee.net/",
+        "@id": "way/115699732",
         "@type": "way"
       }
     },
