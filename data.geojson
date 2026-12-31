@@ -6551,9 +6551,9 @@
       "properties": {
         "alt_name": "KUSS41 - LesBiSchwules Jugendzentrum",
         "amenity": "social_facility",
+        "female": "welcome",
         "lgbtq": "primary",
-        "lgbtq:men": "welcome",
-        "lgbtq:women": "welcome",
+        "male": "welcome",
         "name": "KUSS41",
         "opening_hours": "Tu-We 18:00-22:00; Fr 16:00-23:00",
         "social_facility:for": "juvenile",
@@ -7055,10 +7055,10 @@
         "contact:fax": "+49 89 23001982",
         "contact:phone": "+49 89 23001981",
         "contact:website": "https://stadt.muenchen.de/rathaus/verwaltung/direktorium/lgbtiq-stelle",
+        "female": "welcome",
         "lgbtq": "welcome",
-        "lgbtq:men": "welcome",
         "lgbtq:transgender": "welcome",
-        "lgbtq:women": "welcome",
+        "male": "welcome",
         "name": "Koordinierungsstelle zur Gleichstellung von LGBTI*",
         "office": "government",
         "opening_hours": "\"Termine nur nach Vereinbarung\"",
@@ -10278,16 +10278,7 @@
         "indoor_seating": "yes",
         "level": "0",
         "lgbtq": "primary",
-        "lgbtq:bisexual": "primary",
-        "lgbtq:gay": "primary",
-        "lgbtq:lesbian": "primary",
-        "lgbtq:men": "welcome",
-        "lgbtq:queer": "primary",
-        "lgbtq:signed": "yes",
-        "lgbtq:transgender": "primary",
-        "lgbtq:women": "welcome",
         "name": "Friends",
-        "non_binary": "welcome",
         "opening_hours": "We-Sa 18:00+",
         "outdoor_seating": "no",
         "phone": "+49 421 2581860",
@@ -16358,7 +16349,8 @@
         "lgbtq": "welcome",
         "lgbtq:signed": "yes",
         "name": "Hot Cakes",
-        "opening_hours": "Mo-Th 16:00-23:00; Fr 16:00-24:00; Sa 15:00-24:00; Su 15:00-23:00",
+        "opening_hours": "Mo-We 16:00-24:00; Th 15:00-22:00; Fr 15:00-24:00; Sa,Su 14:00-24:00",
+        "phone": "+1-206-258-2591",
         "takeaway": "yes",
         "website": "https://getyourhotcakes.com/pages/cap",
         "wheelchair": "limited",
@@ -18684,31 +18676,6 @@
         "phone": "+33744883135",
         "website": "https://beansmarseille.com/",
         "@id": "node/2376480395",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.4706059,
-          51.3149505
-        ]
-      },
-      "properties": {
-        "addr:city": "Kassel",
-        "addr:country": "DE",
-        "addr:housenumber": "44",
-        "addr:postcode": "34119",
-        "addr:street": "Goethestraße",
-        "alt_name": "FLZ",
-        "amenity": "community_centre",
-        "contact:phone": "+49 561 76690003",
-        "description:de": "Frauen Lesben Zentrum",
-        "lgbtq:women": "only",
-        "name": "FrauenLesbenZentrum",
-        "@id": "node/2393099721",
         "@type": "node"
       }
     },
@@ -27892,7 +27859,8 @@
         "addr:postcode": "10777",
         "addr:street": "Fuggerstraße",
         "addr:suburb": "Schöneberg",
-        "amenity": "bar",
+        "check_date": "2026-12-30",
+        "disused:amenity": "bar",
         "internet_access": "wlan",
         "lgbtq": "primary",
         "lgbtq:gay": "primary",
@@ -28125,7 +28093,8 @@
         "amenity": "community_centre",
         "check_date:opening_hours": "2026-11-09",
         "community_centre:for": "woman",
-        "lgbtq:women": "welcome",
+        "female": "only",
+        "lgbtq": "welcome",
         "name": "Das Sarah - Kulturzentrum für Frauen",
         "name:en": "Women's Community Center 'Das Sarah'",
         "opening_hours:signed": "no",
@@ -28842,7 +28811,8 @@
         "amenity": "cafe",
         "check_date:opening_hours": "2026-11-09",
         "cuisine": "bistro",
-        "lgbtq:women": "welcome",
+        "female": "welcome",
+        "lgbtq": "welcome",
         "name": "Café Sarah",
         "opening_hours": "Fr 19:00-01:00",
         "opening_hours:signed": "no",
@@ -29606,6 +29576,7 @@
         "name": "Mango",
         "opening_hours:signed": "no",
         "outdoor_seating": "yes",
+        "website": "https://www.mango.com/",
         "@id": "node/4116304263",
         "@type": "node"
       }
@@ -34844,8 +34815,8 @@
         "contact:fax": "+49 89 244108283",
         "contact:instagram": "https://www.instagram.com/lez_lesbischqueereszentrum/",
         "contact:phone": "+49 89 46224608",
+        "female": "primary",
         "lgbtq": "primary",
-        "lgbtq:women": "primary",
         "name": "LeZ",
         "operator": "LeTra e.V",
         "website": "https://www.lez-muenchen.de/",
@@ -38894,6 +38865,7 @@
         "addr:city": "Seattle",
         "addr:housenumber": "1801",
         "addr:postcode": "98102",
+        "addr:state": "WA",
         "addr:street": "East Olive Way",
         "amenity": "bar",
         "check_date": "2025-05-08",
@@ -38901,7 +38873,9 @@
         "lgbtq": "welcome",
         "lgbtq:signed": "yes",
         "name": "The Wash",
+        "opening_hours": "Mo-Su 11:00-02:00",
         "outdoor_seating": "yes",
+        "phone": "+1-714-380-1326",
         "website": "https://www.thewashseattle.com",
         "@id": "node/5731552621",
         "@type": "node"
@@ -44304,12 +44278,14 @@
         "addr:street": "Lindwurmstraße",
         "alt_name": "CR71",
         "amenity": "cafe",
+        "check_date": "2026-12-30",
         "cuisine": "german;regional",
         "diet:vegan": "yes",
         "diet:vegetarian": "yes",
         "indoor_seating": "yes",
         "internet_access": "wlan",
         "internet_access:fee": "no",
+        "level": "0",
         "lgbtq": "primary",
         "name": "café regenbogen",
         "opening_hours": "Mo-Fr 11:30-14:00, 17:00-22:00",
@@ -65272,6 +65248,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.9597254,
+          60.1871624
+        ]
+      },
+      "properties": {
+        "addr:city": "Helsinki",
+        "addr:housenumber": "24",
+        "addr:postcode": "00500",
+        "addr:street": "Pengerkatu",
+        "amenity": "restaurant",
+        "check_date": "2026-12-30",
+        "contact:facebook": "https://www.facebook.com/peacekitchenhelsinki/",
+        "contact:instagram": "peace.kitchen.helsinki",
+        "cuisine": "thai;noodle",
+        "diet:gluten_free": "yes",
+        "diet:lactose_free": "only",
+        "diet:vegan": "only",
+        "diet:vegetarian": "only",
+        "email": "thaivegankitchen@gmail.com",
+        "indoor_seating": "yes",
+        "level": "0",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "Peace Kitchen",
+        "opening_hours": "Mo-Fr 11:00-21:00; Sa 12:00-21:00",
+        "operator": "Thai Vegan Kitchen",
+        "outdoor_seating": "parklet",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+358 50 5393645",
+        "reservation": "yes",
+        "subject": "LGBT Pride",
+        "subject:wikidata": "Q51406",
+        "takeaway": "yes",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "toilets:wheelchair": "no",
+        "website": "https://peacekitchen.fi/",
+        "website:menu": "https://orders.podiumapps.com/storefront/view/peace-kitchen-kallio/38aae82d4751a6245e4fdb961b223062848dcf27",
+        "wheelchair": "no",
+        "@id": "node/10832411137",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.8917113,
           52.3661979
         ]
@@ -67694,7 +67722,6 @@
       },
       "properties": {
         "addr:city": "Tas-Sliema",
-        "addr:country": "MT",
         "addr:housenumber": "19",
         "addr:postcode": "SLM 1859",
         "addr:street": "Triq Windsor",
@@ -77787,6 +77814,24 @@
         "office": "government",
         "wheelchair": "yes",
         "@id": "node/12518705287",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6717747,
+          45.634632
+        ]
+      },
+      "properties": {
+        "addr:postcode": "98660",
+        "lgbtq": "welcome",
+        "name": "White Oak Books",
+        "shop": "books",
+        "@id": "node/12534653401",
         "@type": "node"
       }
     },
@@ -96704,6 +96749,23 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6704175,
+          45.6262865
+        ]
+      },
+      "properties": {
+        "lgbtq": "welcome",
+        "name": "Neon Kitty",
+        "shop": "gift",
+        "@id": "node/14535589451",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
@@ -105087,8 +105149,6 @@
         "height": "6",
         "indoor_seating": "yes",
         "lgbtq": "primary",
-        "lgbtq:men": "welcome",
-        "lgbtq:women": "welcome",
         "name": "Schwule Sau",
         "opening_hours": "Fr 21:00-18:00+; Sa 22:00-18:00+",
         "outdoor_seating": "no",
@@ -109733,12 +109793,12 @@
         "contact:fax": "+49 271 2383550",
         "contact:phone": "+49 271 53297",
         "contact:website": "https://andersroom.de/",
+        "female": "welcome",
         "lgbtq": "primary",
-        "lgbtq:men": "welcome",
         "lgbtq:queer": "primary",
         "lgbtq:signed": "yes",
         "lgbtq:transgender": "welcome",
-        "lgbtq:women": "welcome",
+        "male": "welcome",
         "name": "andersROOM",
         "office": "association",
         "opening_hours": "\"verschiedene regelmäßige Termine: https://andersroom.de/termine/\"",
