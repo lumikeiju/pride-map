@@ -590,7 +590,6 @@
         "name": "Schwulenberatung Berlin",
         "opening_hours": "Mo-Fr 09:00-20:00",
         "phone": "+49 233 690 70",
-        "provided_for:homosexual": "yes",
         "website": "https://schwulenberatungberlin.de/",
         "wheelchair": "yes",
         "@id": "node/268917395",
@@ -17798,6 +17797,43 @@
         "payment:visa": "yes",
         "wheelchair": "no",
         "@id": "node/2258353008",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5550782,
+          47.2165132
+        ]
+      },
+      "properties": {
+        "amenity": "restaurant",
+        "changing_table": "yes",
+        "check_date": "2026-12-31",
+        "check_date:diet:vegan": "2026-10-24",
+        "check_date:diet:vegetarian": "2026-10-24",
+        "check_date:opening_hours": "2026-10-30",
+        "contact:housenumber": "5",
+        "contact:instagram": "rosemary_patisserie",
+        "contact:phone": "+33 2 28 29 77 94",
+        "contact:street": "Rue des Bons Français",
+        "cuisine": "coffee_shop;brunch",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "highchair": "yes",
+        "indoor_seating": "yes",
+        "lgbtq": "welcome",
+        "name": "Rosemary",
+        "opening_hours": "We-Su 09:30-19:30",
+        "outdoor_seating": "pedestrian_zone",
+        "pastry": "yes",
+        "was:amenity": "restaurant",
+        "was:name": "Vacarme",
+        "wheelchair": "no",
+        "@id": "node/2258874082",
         "@type": "node"
       }
     },
@@ -58708,10 +58744,13 @@
         "amenity": "fuel",
         "brand": "Olerex",
         "brand:wikidata": "Q16931205",
-        "description": "Jaam lahti 24/7, pood E-P 06-22",
+        "check_date": "2026-12-31",
         "lgbtq": "welcome",
         "name": "Olerex Otepää tankla",
-        "opening_hours": "Mo-Su 06:00-22:00",
+        "opening_hours": "24/7",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
         "phone": "+372 5332 6009",
         "self_service": "yes",
         "website": "https://olerex.ee/",
@@ -86629,9 +86668,13 @@
         "addr:housenumber": "4",
         "addr:postcode": "00530",
         "addr:street": "Kaikukatu",
+        "alt_name": "H2O2 Bar",
         "amenity": "nightclub",
+        "check_date": "2027-01-01",
         "cocktails": "yes",
         "contact:instagram": "https://www.instagram.com/h2o2.bar",
+        "email": "hello@h2o2.bar",
+        "fee": "yes",
         "indoor_seating": "yes",
         "level": "-1",
         "lgbtq": "primary",
@@ -86642,10 +86685,17 @@
         "name": "H₂O₂ Bar",
         "opening_hours": "Fr-Sa 21:00-04:30",
         "outdoor_seating": "yes",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "short_name": "H₂O₂",
         "smoking": "outside",
         "toilets": "yes",
         "toilets:access": "customers",
         "website": "https://h2o2.bar/",
+        "wheelchair": "limited",
         "@id": "node/13415369402",
         "@type": "node"
       }
@@ -87230,6 +87280,35 @@
         "phone": "+48 12 420 18 20",
         "website": "https://www.quattro-pizza.pl/",
         "@id": "node/13524371958",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3808888,
+          43.6659719
+        ]
+      },
+      "properties": {
+        "addr:city": "Toronto",
+        "addr:housenumber": "505",
+        "addr:postcode": "M4Y 1H2",
+        "addr:province": "ON",
+        "addr:street": "Church Street",
+        "amenity": "cafe",
+        "cuisine": "coffee_shop",
+        "internet_access": "wlan",
+        "lgbtq": "primary",
+        "name": "Understory",
+        "opening_hours": "Tu-Sa 08:00-22:00; Su-Mo 08:00-18:00",
+        "outdoor_seating": "no",
+        "phone": "+1-416-923-7070",
+        "website": "https://www.understorycafe.com/",
+        "website:menu": "https://www.understorycafe.com/menu",
+        "@id": "node/13527051034",
         "@type": "node"
       }
     },
@@ -96733,6 +96812,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.1399535,
+          42.6559033
+        ]
+      },
+      "properties": {
+        "addr:city": "Andover",
+        "addr:housenumber": "36",
+        "addr:postcode": "01810",
+        "addr:state": "MA",
+        "addr:street": "Main Street",
+        "check_date": "2026-12-27",
+        "contact:instagram": "https://www.instagram.com/highlandandheather",
+        "lgbtq:signed": "yes",
+        "name": "Highland & Heather",
+        "phone": "+1-978-961-7306",
+        "shop": "gift",
+        "website": "https://highlandandheather.com/",
+        "@id": "node/14530761316",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.3301653,
           50.3501141
         ]
@@ -96760,6 +96865,33 @@
         "name": "Neon Kitty",
         "shop": "gift",
         "@id": "node/14535589451",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.3474701,
+          26.061372
+        ]
+      },
+      "properties": {
+        "addr:city": "Davie",
+        "addr:housenumber": "4725",
+        "addr:postcode": "33330",
+        "addr:state": "FL",
+        "addr:street": "Southwest 148th Avenue",
+        "addr:unit": "202",
+        "amenity": "doctors",
+        "check_date": "2026-12-28",
+        "healthcare": "doctor",
+        "healthcare:speciality": "plastic_surgery",
+        "lgbtq:transgender": "primary",
+        "name": "The Garramone Center",
+        "website": "https://drgarramone.com/",
+        "@id": "node/14536495317",
         "@type": "node"
       }
     },
@@ -157115,6 +157247,77 @@
         "phone": "+1-816-842-1919",
         "website": "https://www.hamburgermarys.com/kc/",
         "@id": "way/1590307717",
+        "@type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.7053746,
+              10.7746428
+            ],
+            [
+              106.7052628,
+              10.774786
+            ],
+            [
+              106.7051647,
+              10.7749116
+            ],
+            [
+              106.705201,
+              10.7749389
+            ],
+            [
+              106.7053003,
+              10.7749787
+            ],
+            [
+              106.705353,
+              10.7748539
+            ],
+            [
+              106.7054648,
+              10.7747108
+            ],
+            [
+              106.7054835,
+              10.7746868
+            ],
+            [
+              106.7053934,
+              10.7746188
+            ],
+            [
+              106.7053746,
+              10.7746428
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "addr:city": "Thành phố Hồ Chí Minh",
+        "addr:housenumber": "6-8",
+        "addr:street": "Hồ Huấn Nghiệp",
+        "addr:subdistrict": "Phường Sài Gòn",
+        "building": "yes",
+        "building:levels": "7",
+        "internet_access": "yes",
+        "internet_access:fee": "customers",
+        "lgbtq": "welcome",
+        "name": "Khách sạn The Myst Đồng Khởi",
+        "name:en": "The Myst Dong Khoi Hotel",
+        "phone": "02835203040",
+        "rooms": "108",
+        "stars": "5",
+        "start_date": "2017",
+        "tourism": "hotel",
+        "website": "https://www.themystdongkhoihotel.com",
+        "@id": "way/1599126699",
         "@type": "way"
       }
     },
