@@ -563,7 +563,6 @@
         "lgbtq": "primary",
         "name": "Yöhuikka",
         "opening_hours": "Fr-Sa 22:00-05:00",
-        "website": "https://www.hevimesta.com/",
         "@id": "node/268763473",
         "@type": "node"
       }
@@ -14635,9 +14634,10 @@
         "addr:postcode": "98225",
         "addr:state": "WA",
         "addr:street": "Railroad Avenue",
+        "alt_name": "Cafe Hazeltree",
         "amenity": "cafe",
         "changing_table": "yes",
-        "check_date": "2026-11-20",
+        "check_date": "2027-01-01",
         "cuisine": "coffee_shop",
         "diet:non-vegetarian": "yes",
         "diet:vegan": "yes",
@@ -14647,8 +14647,9 @@
         "internet_access:fee": "customers",
         "level": "0",
         "lgbtq": "welcome",
-        "name": "Cafe Hazeltree",
-        "opening_hours": "14:00-24:00",
+        "name": "The Fishbowl Aquarium Cafe",
+        "old_name": "Cafe Hazeltree",
+        "opening_hours": "12:00-24:00",
         "payment:cash": "yes",
         "payment:cash:USD": "yes",
         "payment:contactless": "yes",
@@ -19962,7 +19963,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.3809797,
+          -89.3809881,
           43.0747574
         ]
       },
@@ -47799,36 +47800,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -69.6547893,
-          44.5413254
-        ]
-      },
-      "properties": {
-        "addr:city": "Waterville",
-        "addr:housenumber": "84",
-        "addr:postcode": "04901",
-        "addr:state": "ME",
-        "addr:street": "Kennedy Memorial Drive",
-        "amenity": "cafe",
-        "brand": "Aroma Joe's",
-        "brand:wikidata": "Q96475501",
-        "cuisine": "coffee_shop",
-        "drive_through": "yes",
-        "lgbtq": "welcome",
-        "name": "Aroma Joe's",
-        "opening_hours": "Mo-Su 05:00-22:00",
-        "phone": "+12076604218",
-        "takeaway": "yes",
-        "website": "https://aromajoes.com/",
-        "@id": "node/7201671076",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -57.584145,
           -37.9791559
         ]
@@ -58732,8 +58703,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.496073,
-          58.0597843
+          26.4960928,
+          58.0597506
         ]
       },
       "properties": {
@@ -96822,8 +96793,9 @@
         "addr:postcode": "01810",
         "addr:state": "MA",
         "addr:street": "Main Street",
-        "check_date": "2026-12-27",
+        "check_date": "2027-01-01",
         "contact:instagram": "https://www.instagram.com/highlandandheather",
+        "level": "0",
         "lgbtq:signed": "yes",
         "name": "Highland & Heather",
         "phone": "+1-978-961-7306",
